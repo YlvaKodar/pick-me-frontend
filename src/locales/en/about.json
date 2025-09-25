@@ -1,0 +1,69 @@
+{
+  "ylvakodar": [
+    "Me: Creative and detail-oriented developer student with a passion for problem-solving and sustainability. ",
+    "You: Warm, knowledgeable and upright organization,",
+    "longing to offer a keen and curious junior a meaningful and (appropriately) challenging developer experience ",
+    "– remote or hybrid in Uppsala, Stockholm or Östersund."],
+  "areWeAMatch": [
+    "I'm an aspiring developer longing for my first Real Life Developer Experience. Can you give it to me?",
+    "In exchange, I can offer you an enthusiastic and curious junior developer, with strong communication skills and high work ethics, ",
+    "who comes highly recommended by former colleagues (in completely unrelated fields). ",
+    "My main programming language is Java, but I'm open to trying new things.\n\n",
+    "As a fresh but keen coder, I feel sure my future career will be stimulating and creative. ",
+    "But equally important to me is feeling good about what I do. I still care about this planet, ",
+    "and so I choose not to work for industries such as aviation, meat production or fast fashion.\n\n",
+    "Are we a match?"],
+  "whyCodeLess": [
+    "I got hooked on coding for the same reasons I got hooked on text editing and musical arrangement: ",
+    "programming is a creative process that requires precision, curiosity. ",
+    "You need to understand rules and conventions, and you need to know when to follow them and when to try something unorthodox."
+  ],
+  "whyCodeMore": [
+    "Wise people have been trying to convince me to try programming for a long time. ",
+    "A few years ago, I finally heard them. I was working in a school library at the time. ",
+    "I loved my job, but I was forced to realize that it wouldn't work for me and my neuroatypical, noise-sensitive brain in the long run. ",
+    "If I wanted a long and healthy working life, I had to rethink.\n\n",
+    "I needed something that was challenging, creative, and fun. ",
+    "Although I wanted to work with others and be part of a team, I also knew that I needed space to work undisturbed and focused to feel good. ",
+    "I needed to find a place where an alternative perspective is a strength, ",
+    "not a handicap. So I took an introductory Java course and it felt right."],
+  "education": [
+    "I am currently enrolled in <1>Nackademin</1>'s vocational education Java Developer. ",
+    "Courses include object-oriented programming, functional programming, backend, database technology, IT security, ",
+    "design patterns, frontend, devops and more."],
+  "easyAnswer": [
+    "I am a good choice. I work hard and thoroughly, I take responsibility for my own learning and I am reliable, social and driven. ",
+    "I care about my own well-being, as well as the well-being of others. My previous working life has involved a lot of independent work ",
+    "and project managing. I am used to identifying and solving problems on my own. ",
+    "But I am also used to coordinating and organizing work with colleagues, as well as guiding and supporting others in their learning. ",
+    "I have good communication skills, both in writing and verbally. ",
+    "I am new to programming. But it suits me and I enjoy it, so I will be good at it."],
+  "hardAnswerLess": [
+    "If your company is like many others I've read about recently, you've written somewhere that you strive for diversity, ",
+    "cherish alternative perspectives, or consider your employees' differences to be your main strength. ",
+    "If these are more than empty words for you, I hope you'll keep reading.\n\n ",
+    "I have a neuropsychiatric functional disorder. Most people I meet, acquaintances and colleagues, don't know about it, ",
+    "nor do they notice it. But it affects every aspect of my life. I know I'm taking a risk by telling you this. \n\n",
+    "In a perfect world, I shouldn’t have to tell you, and I'd better not get myself started on our society ",
+    "and its views on \"healthy\" versus \"dysfunctional\". But things are what they are, ",
+    "and I'm currently in the process of reorganizing my entire life, with the goal of finding my spot in this society, ",
+    "so I choose to play with open cards."],
+  "hardAnswerMore": [
+    "My brain does not understand the concept of \"a reasonable amount\". It's always putting in too much or too little. ",
+    "I work best when I get to focus on complex, immersive things that leave no room for divided attention, ",
+    "such as gaming, coding, singing or making musical scores. But everyday tasks, things others do on autopilot, ",
+    "I find unreasonably difficult, and social situations cost me enormous amounts of energy. ","Like many other NPF women\n",
+    "• I managed to <2>compensate for my difficulties</2> until I was in my early 20's\n",
+    "• I was signed off sick and <3>diagnosed with all sorts of affective disorders</3> as a young adult\n",
+    "• I had spent many years at constant war with existence when <4>I finally got the right diagnosis</4>.\n\n",
+    "But in the end I got it, and now I know this: It's expensive for me to function \"normally\". ",
+    "That's why I don't have 100 % work capacity – at least not if by \"100 %\" you mean 40 hours a week. ",
+    "My 100 % goes by faster than that. Despite that, I'm doing a 100 % education. ",
+    "But I'm not looking for a 100 % working life. I'm looking for a working life that's sustainable for me."],
+    "links": {
+      "nackademin": "https://nackademin.se/utbildningar/javautvecklare-distans/",
+      "neuroOne": "https://www.additudemag.com/adhd-in-girls-women/",
+      "neuroTwo": "https://psychology.org.au/insights/why-are-so-many-neurodivergent-women-misdiagnosed",
+      "neuroThree": "https://www.durham.ac.uk/research/current/thought-leadership/women-with-autism--adhd-arent-diagnosed-until-adulthood/"
+    }
+}
