@@ -1,4 +1,4 @@
-import logo from './logo.svg';
+
 import './App.css';
 
 function App() {
@@ -71,7 +71,6 @@ function App() {
               <span className="text-primary">KODAR</span>
             </h1>
             <div className="subheading mb-5">
-              {/* <a href="mailto:name@email.com">ylva.frojmark@yh.nackademin.se</a>*/ }
             </div>
             <p className="lead mb-5"
                data-sv="Finnes: Kreativ och detaljorienterad Javastudent med intresse för problemlösning
@@ -955,10 +954,6 @@ function App() {
             </div>
           </div>
         </section>
-        { /* Bootstrap core JS*/ }
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-          { /*} Core theme JS*/ }
-        <script src="js/scripts.js"></script>
         <a href="https://ylvakodar.github.io/LookWhosTalking/"
            target="_blank"
            className="floating-app-btn"
