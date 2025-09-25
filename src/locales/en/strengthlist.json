@@ -1,0 +1,72 @@
+{
+  "strengthTitle" : "Here's why this might be great news to you:",
+
+  "selfknowledge" : {
+    "header": "• I know myself. I mean really.",
+    "content": [
+      "I've had to spend many years figuring out who I am, how I function; ",
+      "my strengths and my limitations. And while working on that, I also learned a lot about others. ",
+      "The result is that I know where I have myself better than most people do. And you will know that too."
+    ]
+  },
+
+  "smarts" : {
+    "header": "• I'm smart.",
+    "content": [
+      "As useless as I am when it comes to multitasking, housekeeping or frankly even brushing my own darn teeth ",
+      "without losing track, as good am I at finding creative solutions to complex problems, ",
+      "understanding overall structures and seeing details others miss. (I'd rather have the former but what can you do?)"
+    ]
+  },
+
+  "platitudes" : {
+    "header": "• I don't do platitudes and empty promises.",
+    "content": [
+      "I just don't care for them. If I'm gonna sell you on something, I'd rather know that it's something I can deliver. ",
+      "So if I tell you that I'm good at something, it's usually because I am. In the same way, ",
+      "I'll be honest about what I can't do, what I need to go through again, or what I feel unsure about."
+    ]
+  },
+
+  "standards" : {
+    "header": "• I set high standards for my work.",
+    "content": [
+      "I like it when things I work on turn out well, so I usually make sure they do."
+    ]
+  },
+
+  "pragmatics" : {
+    "header": "• I am pragmatic.",
+    "content": [
+      "I know that in order to really solve a problem, you need to adjust the solution to the world such as it is, ",
+      "and not such as you’d like it to be. But I also know that lots of things in this world really aren’t as fixed ",
+      "as we tend to perceive them, so it’s always worth exploring the possibility of turning them upside down."
+    ]
+  },
+
+  "focus" : {
+    "header": "• I am focused.",
+    "content": [
+      "I like to focus on work when I'm working, and on other things when I'm not."
+    ]
+  },
+
+  "wants" : {
+    "header": "• All I want is to find the right place and stay there.",
+    "content": [
+      "I don't care about high salaries and fancy titles. ",
+      "I care about being happy where I am, doing something that feels meaningful, and knowing that I'm doing it well."
+    ]
+  },
+
+  "conditions" : {
+    "header": "• I perform well even under conditions that are bad for me. As long as I don't have to do it all the time.",
+    "content": [
+      "Working with teenagers means never being able to finish your train of thoughts without interruptions. ",
+      "It means constantly having to switch between being an administrator, a communicator, an inspirer; ",
+      "emotional support, rubber duck, friend; teaching assistant, security guard, guide. ",
+      "It is trying to hear your own thoughts over 20 restless thirteen-year-olds in a tiny room. ",
+      "None of this suits me at all. But I did it anyway and I did it well."
+    ]
+  }
+}

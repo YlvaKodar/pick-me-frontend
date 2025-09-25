@@ -1,0 +1,71 @@
+{
+  "strengthTitle" : "Nu ska jag berätta varför det som har varit jobbigt för mig kan bli en fördel för dig",
+
+  "selfknowledge" : {
+    "header": "• Jag känner mig själv.",
+    "content": [
+      "Jag har tvingats lägga många år på att ta reda på vem jag är, hur jag fungerar och vad jag behöver för att må bra. ",
+      "Jag vet var jag har mig, och det kommer du också att veta."
+    ]
+  },
+
+  "smarts" : {
+    "header": "• Jag är smart.",
+    "content": [
+      "Lika värdelös som jag är på att \"ha många bollar i luften\" och \"vara spindeln i nåt jäla nät\", ",
+      "lika bra är jag på att hitta kreativa lösningar på komplexa problem, förstå övergripande strukturer och se detaljer andra missar."
+    ]
+  },
+
+  "platitudes" : {
+    "header": "• Jag jobbar inte med floskler och tomma löften.",
+    "content": [
+      "Säger jag att jag är bra på något, så är det för att jag är det. ",
+      "På samma sätt är jag öppen med vad jag inte kan, vad jag behöver gå igenom igen, eller vad jag känner mig osäker på."
+    ]
+  },
+
+  "standards" : {
+    "header": "• Jag ställer höga krav på det jag gör.",
+    "content": [
+      "Jag gillar när saker jag jobbar med blir bra. Därför brukar jag se till att de blir det."
+    ]
+  },
+
+  "pragmatics" : {
+    "header": "• Jag är pragmatisk.",
+    "content": [
+      "Jag vet att bra lösningar är anpassade efter hur verkligheten är, inte hur jag vill att den ska vara. ",
+      "Men jag vet också att det vi upplever som sant, verkligt eller normalt, ",
+      "rätt ofta bara är invanda idéer och rutiner som det är dags att lämna bakom sig."
+    ]
+  },
+
+  "focus" : {
+    "header": "• Jag är fokuserad.",
+    "content": [
+      "Jag gillar att fokusera på att jobba när jag jobbar, och på att vara ledig när jag är ledig. ",
+      "Jag vet att om jag låter min hjärna vila när den behöver, kommer den att vara fokuserad, ",
+      "effektiv och noggrann när jag behöver den till jobbet."
+    ]
+  },
+
+  "wants" : {
+    "header": "• Allt jag vill är att hitta rätt plats och stanna där.",
+    "content": [
+      "Jag bryr mig inte om höga löner och fina titlar. ",
+      "Jag bryr mig om att trivas där jag är, att göra något som känns meningsfullt och att känna att jag gör det bra."
+    ]
+  },
+
+  "conditions" : {
+    "header": "• Jag presterar bra även under förutsättningar som är dåliga för mig. Bara jag slipper göra det jämt.",
+    "content": [
+      "Att jobba med tonåringar är att konstant bli avbruten i sina tankebanor. ",
+      "Att ideligen skifta från att vara administratör, kommunikatör, inspiratör; ",
+      "samtalsstöd, bollblank, vän; hjälplärare, ordningsvakt, guide. ",
+      "Det är att försöka höra sina egna tankar över 20 rastlösa trettonåringar i en stenkorridor. ",
+      "Inget av det här passar mig över huvud taget. Men jag gjorde det ändå och jag gjorde det bra."
+    ]
+  }
+}
