@@ -1,0 +1,42 @@
+{
+  "title": "Projects",
+
+  "lookWhosTalking" : {
+    "head": "Look Who's Talking",
+    "subHead": "Whose voices are heard at your meetings?",
+    "content": [
+      "Look Who's Talking is a tool intended to visualize how speaking time is distributed in gender-mixed meetings. ",
+      "Studies have shown that our perception of how fairly speaking time has been distributed, rarely tallies with reality ",
+      "– we usually reckon it’s been a fair share if men did about 75 % of the talking (i’m sorry, just google it). ",
+      "But seeing these unwanted speaking patterns, is a good first step towards a more inclusive meeting culture.\n\n",
+      "This app is a timer tool that can be used to collect data during meetings. The results are compiled in diagrams, ",
+      "and can be saved in PDF format. The current web app is a prototype; ",
+      "the end goal is a PWA with extended functionality, such as login, data storage and diagrams ",
+      "showing structural changes over time.\n\n",
+      "The app is developed in collaboration with GenderBalance.se."
+    ]
+  },
+
+  "pixelKitten" :{
+    "head": "Pixel Kitten",
+    "subHead": "2D Java puzzle game",
+    "content": [
+      "Pixel Kitten is the hobby project I've picked up on and off since I started learning Java. ",
+      "I was looking for a fun side project that could serve as both relaxation and rehearsal, ",
+      "when I stumbled over RyiSnow's youtube tutorial <1>How to Make a 2D Game in Java</1>. ",
+      "Unlike Ryi I'm not aiming for an RPG adventure game. ",
+      "Instead, I hope one day to present the puzzle game Pixel Kitten, ",
+      "where a lone pixel hero is forced to risk all nine lives among killer rats and endless mazes. ",
+      "You’ll find a teaser below. But Pixel Kitten is a dormant project, so don't hold your breath ..."
+    ]
+  },
+
+  "links": {
+    "ryiSnow": "https://www.youtube.com/playlist?list=PL_QPQmz5C6WUF-pOQDsbsKbaBZqXj4qSq"
+  },
+
+  "buttons": {
+    "tryAppText": "Try Look Who's Talking",
+    "gitHubRepoText": "GitHub repo"
+  }
+}

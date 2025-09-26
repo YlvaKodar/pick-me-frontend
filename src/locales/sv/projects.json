@@ -1,0 +1,43 @@
+{
+  "title": "Projekt",
+
+  "lookWhosTalking" : {
+    "head": "Look Who's Talking",
+    "subHead": "Vilka får höras på era möten?",
+    "content": [
+      "Look Who's Talking är ett verktyg menat att synliggöra hur talartid fördelas i könsblandade mötesgrupper. ",
+      "Studier visar att den egna upplevelsen av hur rättvist talartiden fördelats, ",
+      "oftast stämmer dåligt med verkligheten, särskilt hos den privilegierade gruppen. ",
+      "Men ett synliggörande av oönskade mönster kan leda till förbättrad möteskultur.\n\n",
+      "Appen är ett tidtagar-verktyg som kan användas under möten. ",
+      "Resultatet sammanställs i diagram som kan sparas ner i pdf-format. ",
+      "Den nuvarande webbappen är en prototyp; ",
+      "slutmålet är en PWA-app med utökad funktionalitet för till exempel inloggning, ",
+      "datalagring och statistik-vy för strukturella förändringar över tid.\n\n",
+      "Appen är framtagen i samarbete med GenderBalance.se."
+    ]
+  },
+
+  "pixelKitten" :{
+    "head": "Pixel Kitten",
+    "subHead": "2D Java puzzle game",
+    "content": [
+      "Pixel Kitten är hobbyprojektet jag plockat upp av och till sedan jag började lära mig Java. ",
+      "Jag var på jakt efter ett lustfyllt sidoprojekt som kunde tjäna både som avslappning och repetition, ",
+      "när jag snubblade över RyiSnows youtube-tutorial <1>How to Make a 2D Game in Java</1>. ",
+      "Till skillnad från Ryi siktar jag inte på ett RPG adventure game. ",
+      "Istället hoppas jag förr eller senare kunna presentera pusselspelet Pixel Kitten, ",
+      "där en ensam pixelhjälte tvingas riskera alla sina nio liv bland mördarråttor och ändlösa labyrinter. ",
+      "Du hittar en teaser nedan. Men Pixel Kitten är ett slumrande projekt, så håll inte andan ..."
+    ]
+  },
+
+  "links": {
+    "ryiSnow": "https://www.youtube.com/playlist?list=PL_QPQmz5C6WUF-pOQDsbsKbaBZqXj4qSq"
+  },
+
+  "buttons": {
+    "tryAppText": "Prova Look Who's Talking",
+    "gitHubRepoText": "GitHub-repo"
+  }
+}

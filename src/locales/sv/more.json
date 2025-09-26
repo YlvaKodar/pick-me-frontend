@@ -1,0 +1,66 @@
+{
+  "title": "Annat jag gör",
+
+  "music" : {
+    "head": "Ylva sjunger",
+    "subHead": "Folksång och körnoter",
+    "content": [
+      "Ett av mitt livs stora kärlekar är den vokala folkmusiken. ",
+      "Skälen är för många och för stora, så jag nöjer mig med att säga ",
+      "att det finns få saker så gripande som en överkrusad folklig koral, ",
+      "eller så suggestiva som en riktigt köttig medeltida ballad. ",
+      "Jag är periodvis verksam som musiker med egen firma, men mitt musicerande är framförallt rekreativt.\n\n" ,
+      "Just nu är jag framför allt aktiv i folk-kvartetten Ambra, som arrangerar och framför europeisk folkmusik. ",
+      "Syftet är inte att återskapa, utan att tolka, tradera och vara en liten del av en levande tradition. ",
+      "Tack vare Ambra får jag utforska nya vokaltraditioner, och möta sånger, berättelser, språk och traditioner ",
+      "som jag annars aldrig skulle kommit i kontakt med.\n\n",
+      "Vokal musiktradition är till stor del monofon. ",
+      "Men jag är en stämsångsfantast och jag vill kunna sjunga folkliga visor i polyfona arr, ",
+      "utan att förlora musikens säregna prägel. Det är skälet till att jag började skriva egna arr. ",
+      "Jag arrangerar (främst svensk) folkmusik för fyrstämmig damkör. ",
+      "Några av dem finns till försäljning, styckvis eller i Ambras nothäfte."
+    ]
+  },
+
+  "craft" :{
+    "head": "Ylva skapar",
+    "subHead": "Hantverk och skapande",
+    "content": [
+      "Jag gillar textilt hantverk. Jag syr, stickar och nålbinder. Men det får vi prata mer om en annan gång."
+    ]
+  },
+
+  "nonsens" :{
+    "head": "Ylva leker",
+    "subHead": "Jag tar trams på stort allvar",
+    "content": [
+      "Komplexa spel och överambitiösa lekar. Dumma temafester, onödigt komplicerade pepparkaksbyggen, ",
+      "stop motion-filmer som ingen orkar se till slut och ständigt tramsande för tramsandets skull. ",
+      "Man orkar inte alltid. Men när man orkar, då ska man. ",
+      "Jag har mycket att vara tacksam för, men mest tacksam är jag för att jag får leva mitt liv med någon som känner likadant."
+    ]
+  },
+
+  "mediatags": {
+    "knut": {
+      "head": "Tjukondag Knut 2023",
+      "caption": "Vår första pepparkaks-stop motion. Varning för starka scener."
+    },
+    "broadsheet": {
+      "head": "En sorgesam visa om sjukdom och nöd",
+      "caption": "En alldeles för lång, skillingtrycks-inspirerad pandemi-visa."
+    },
+    "carmina": {
+      "head": "Carmina Gutlandia",
+      "caption": "Cards against humanity's schmedeltida plastsyrra."
+    },
+    "moon": {
+      "head": "Paper Moon",
+      "caption": "En tjurig pappersmåne."
+    }
+  },
+
+  "buttons":{
+    "ambraText": "Ambras nothäfte"
+  }
+}

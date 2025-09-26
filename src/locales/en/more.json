@@ -1,0 +1,65 @@
+{
+  "title": "Other things I like to do",
+
+  "music" : {
+    "head": "Music",
+    "subHead": "Folk songs and musical scores",
+    "content": [
+      "One of the great loves of my life is vocal folk songs. The reasons are endless, ",
+      "so for now, let me just state the fact that there are few things as moving as an overly ornate chorale, ",
+      "or as hauntingly suggestive and ruthless as a sanguine medieval ballad. \n\n",
+      "Right now I am mainly active in the vocal folk quartet Ambra. ",
+      "Ambra arranges and performs European folk music. The aim is not to recreate, but to interpret, transmit and, ",
+      "by doing so, participate in a living oral tradition. ",
+      "Thanks to Ambra I get to explore unfamiliar vocal traditions and encounter songs, stories, ",
+      "languages and traditions that I would otherwise never have come into contact with. \n\n ",
+      "Our vocal tradition is largely monophonic. ",
+      "But I want to be able to sing traditional songs in polyphonic arrangements. ",
+      "And so I started to write musical arrangements of (mainly Swedish) folk songs for four-part women's choir. ",
+      "Some of them are available for purchase, individually or in Ambra's sheet music booklet."
+    ]
+  },
+
+  "craft" :{
+    "head": "Craft and creativity",
+    "subHead": "Yarn and fabrics",
+    "content": [
+      "Coming soon ..."
+    ]
+  },
+
+  "nonsens" :{
+    "head": "Nothing useful what so ever",
+    "subHead": "Taking nonsense seriously",
+    "content": [
+      "Complex games and overambitious nonsense. ",
+      "Stupid theme parties, unnecessarily complicated gingerbread houses, ",
+      "stop motion films that no one sees and the endless planning of the next, useless project. ",
+      "I have a lot to be grateful for, but most of all I'm grateful that I get to live my life ",
+      "with someone who loves playing as much as I do."
+    ]
+  },
+
+  "mediatags": {
+    "knut": {
+      "head": "Saint Knut's Day 2023",
+      "caption": "Our first gingerbread stop motion."
+    },
+    "broadsheet": {
+      "head": "En sorgesam visa om sjukdom och nöd",
+      "caption": "A broadsheet inspired pandemic song."
+    },
+    "carmina": {
+      "head": "Carmina Gutlandia",
+      "caption": "Cards against humanity's poor, schmedieval relation."
+    },
+    "moon": {
+      "head": "Paper Moon",
+      "caption": "A grumpy paper moon."
+    }
+  },
+
+  "buttons":{
+    "ambraText": "Ambra's sheet music"
+  }
+}
