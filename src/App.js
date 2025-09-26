@@ -1,13 +1,12 @@
-
 import './App.css';
+import { useTranslation } from 'react-i18next';
 
 function App() {
+
+  const {t} = useTranslation();
+
   return (
     <div className="App">
-
-
-
-
 
       <div id="page-top">
       {/* Navigation */}
@@ -61,6 +60,7 @@ function App() {
           </ul>
         </div>
       </nav>
+
       {/*} Page content*/ }
       <div className="container-fluid p-0">
 
@@ -70,113 +70,46 @@ function App() {
               YLVA
               <span className="text-primary">KODAR</span>
             </h1>
-            <div className="subheading mb-5">
-            </div>
-            <p className="lead mb-5"
-               data-sv="Finnes: Kreativ och detaljorienterad Javastudent med intresse för problemlösning
-                och hållbarhet. Sökes: Stabil arbetsplats – distans eller hybrid i Uppsala, Stockholm eller Östersund – som kan erbjuda en engagerad och
-                nyfiken junior meningsfull LIA att växa i och lära av."
-               data-en="Me: Creative and detail-oriented Java student with a passion for problem-solving and sustainability. You: Warm, knowledgeable and upright organization, longing to offer a keen and curious intern meaningful and (appropriately) challenging developer experience – remote or hybrid in Uppsala, Stockholm or Östersund.">
-              Finnes: Kreativ och detaljorienterad Javastudent med intresse för problemlösning
-              och hållbarhet. Sökes: Stabil arbetsplats – distans eller hybrid i Uppsala, Stockholm eller Östersund –
-              som kan erbjuda en engagerad och
-              nyfiken junior meningsfull LIA att växa i och lära av.
+            <div className="lead mb-5"></div>
+            <p className="lead mb-5 pre-wrap">
+              {t('about.ylvakodar.content', {returnObjects: true}).join('')}
             </p>
+
+
             <div className="social-icons">
-              <a className="social-icon" href="mailto:ylva.frojmark@yh.nackademin.se"><i className="fas fa-envelope"></i></a>
+              <a className="social-icon" href="mailto:ylva.frojmark@yh.nackademin.se"><i
+                  className="fas fa-envelope"></i></a>
               <a className="social-icon" href="https://github.com/YlvaKodar" target="_blank" rel="noopener"><i
                   className="fab fa-github"></i></a>
-              <a className="social-icon" href="https://www.linkedin.com/in/ylva-fr%C3%B6jmark-439a70338/" target="_blank"
+              <a className="social-icon" href="https://www.linkedin.com/in/ylva-fr%C3%B6jmark-439a70338/"
+                 target="_blank"
                  rel="noopener"><i className="fab fa-linkedin-in"></i></a>
             </div>
           </div>
         </section>
+
         <hr className="m-0"/>
 
-        {/* About */ }
+        {/* About */}
         <section className="resume-section" id="about">
           <div className="resume-section-content">
-            <h2 className="mb-5" data-sv="Hej!" data-en="Hello!">Om mig</h2>
+            <h2 className="mb-5">{t("about.title")}</h2>
             <div className="d-flex flex-column flex-md-row justify-content-between mb-5" id="are-we-a-match">
               <div className="flex-grow-1">
                 <div className="mt-3">
-                  <h3 className="mb-0" data-sv="Vill ni bli min LIA-plats?" data-en="Can I spend some time with you?">
-                    Vill ni bli min LIA-plats?</h3>
-                  <p data-sv="   Jag är en blivande utvecklare som söker LIA oktober&nbsp;-25&nbsp;–&nbsp;mars&nbsp;-26. Det huvudsakliga
-                            språket
-                            i min utbildning är Java, men jag är öppen för att jobba med andra språk under min LIA.
-                            Plugg är härligt, men nu ser jag fram emot att få prova livet som utvecklare på riktig. Jag
-                            söker er som vill lära mig allt ni kan. I utbyte kan jag erbjuda sex månader med en nyfiken
-                            och läraktig kodare med god förmåga att kommunicera i tal och skrift, hög arbetsmoral, och
-                            goda vitsord (från helt andra områden).
-
-                            <br /><br />Som färsk men entusiastisk kodare vet jag att mitt arbetsliv kommer att vara mentalt
-                            stimulerande och kreativt. Men lika viktigt för mig är att jag kan stå för vad jag är med
-                            och
-                            skapar. Jag vill inte leva på att underblåsa klimatkrisen och väljer därför att tacka nej
-                            till
-                            att arbeta för industrier som flyg-, kött-, eller fast fashion-.
-
-                            <br /><br />Är vi en match?"
-                     data-en="I'm an aspiring developer seeking LIA (internship) October&nbsp;2025&nbsp;–&nbsp;March&nbsp;2026.
-                            However much I enjoy studying, I am now yearning for the Real Life Developer Experience. Can you give it to me?
-                            In exchange, I can offer you six months with an enthusiastic and curious
-                            junior developer, with strong communication skills and high work ethics, who comes highly recommended by former colleagues
-                            (in completely unrelated fields). My main programming language is
-                            Java, but I'm open to trying new things.
-
-                            <br /><br />As a fresh but keen coder, I feel sure my future career will be
-                            stimulating and creative. But equally important to me is feeling good about what I do.
-                            I still care about this planet, and so I choose not to work
-                            for industries such as aviation, meat production or fast fashion.
-
-                            <br /><br />Are we a match?">
-                    Jag är en blivande utvecklare som söker LIA oktober&nbsp;-25&nbsp;–&nbsp;mars&nbsp;-26. Det
-                    huvudsakliga
-                    språket
-                    i min utbildning är Java, men jag är öppen för att jobba med andra språk under min LIA.
-                    Plugg är härligt, men nu ser jag fram emot att få prova livet som utvecklare på riktig. Jag
-                    söker er som vill lära mig allt ni kan. I utbyte kan jag erbjuda sex månader med en nyfiken
-                    och läraktig kodare med god förmåga att kommunicera i tal och skrift, hög arbetsmoral, och
-                    goda vitsord (från helt andra områden).
-
-                    <br /><br />Som färsk men entusiastisk kodare vet jag att mitt arbetsliv kommer att vara mentalt
-                      stimulerande och kreativt. Men lika viktigt för mig är att jag kan stå för vad jag är med
-                      och
-                      skapar. Jag vill inte leva på att underblåsa klimatkrisen och väljer därför att tacka nej
-                      till
-                      att arbeta för industrier som flyg-, kött-, eller fast fashion-.
-
-                    <br /><br />Är vi en match? </p>
+                  <h3 className="mb-0">{t("about.areWeAMatch.head")}</h3>
+                  <p className="pre-wrap">
+                    {t("about.areWeAMatch.content", {returnObjects: true}).join('')}
+                  </p>
                 </div>
               </div>
             </div>
             <div className="d-flex flex-column flex-md-row justify-content-between mb-5" id="why-code">
               <div className="flex-grow-1">
-                <h3 className="mb-0" data-sv="Varför kod?" data-en="Why coding?">Varför kod?</h3>
-                <p data-sv="Jag fastnade för kod av samma skäl som jag tidigare fastnat för textvård och musik-arrangering:
-                        programmering
-                        är en kreativ process som kräver noggrannhet, nyfikenhet och mycket klur över små detaljer. Man
-                        behöver
-                        förstå regler och konventioner, och man behöver veta när man bör följa dem och när det är läge
-                        att prova något nytt. Och man behöver tycka att
-                        den euforiska känslan av att ha löst ett problem överväger den tålamodsprövande vägen dit. Om
-                        och om igen."
-                   data-en="I got hooked on coding for the same reasons I got hooked on text editing and musical arrangement:
-                        programming
-                        is a creative process that requires precision, curiosity. You
-                        need to
-                        understand rules and conventions, and you
-                        need to know when to follow them and when to
-                        try something unorthodox.">
-                  Jag fastnade för kod av samma skäl som jag tidigare fastnat för textvård och musik-arrangering:
-                  programmering
-                  är en kreativ process som kräver noggrannhet, nyfikenhet och mycket klur över små detaljer. Man
-                  behöver
-                  förstå regler och konventioner, och man behöver veta när man bör följa dem och när det är läge
-                  att prova något nytt. Och man behöver tycka att
-                  den euforiska känslan av att ha löst ett problem överväger den tålamodsprövande vägen dit. Om
-                  och om igen. </p>
+                <h3 className="mb-0">{t("about.whyCode.head")}</h3>
+                <p className="pre-wrap">
+                  {t("about.whyCode.content", {returnObjects: true}).join('')}
+                </p>
 
                 <button className="btn btn-outline-primary btn-sm mb-3" type="button"
                         data-bs-toggle="collapse" data-bs-target="#readMoreCode"
@@ -185,51 +118,8 @@ function App() {
                 </button>
 
                 <div className="collapse" id="readMoreCode">
-                  <p data-sv="Många kloka människor har genom åren försökt få mig att förstå att programmering är för
-                            mig. Men inte förrän nyligen började jag lyssna.
-                            Då jobbade jag i skolbibliotek. Jag älskade mitt jobb, och
-                            planerade för en påbyggnadsutbildning som skulle göra mig till fullfjädrad
-                            skolbibliotekarie.
-                            Som tur är tvingades jag
-                            inse i tid att allt som är roligt inte är nyttigt. Mitt jobb var toppen för mig i lagom små
-                            doser, men min neuroatypiska,
-                            ljudkänsliga hjärna skulle inte orka dela arbetsplats med tonåringar i längden. Om jag ville
-                            hålla ett arbetsliv var jag tvungen att tänka om.
-                            <br /><br />Jag behövde något som var utmanande, kreativt och roligt. Jag ville ha möjligheten
-                            att
-                            få skapa med andra och vara en del i ett arbetslag,
-                            men visste samtidigt att jag behöver utrymme att få arbeta ostört och fokuserat för att må
-                            bra.
-                            Jag behövde hitta en plats där en alternativ ingångsvinkel
-                            är en styrka och inte ett handikapp. Så jag gick en introduktionskurs i Java och det kändes
-                            helt rätt."
-                     data-en="Wise people have been trying to convince me to try programming for a long time.
-                           A few years ago, I finally heard them. I was working in a school library at the time.
-                           I loved my job, but I was forced to realize that it wouldn't work for me and my neuroatypical,
-                           noise-sensitive brain in the long run. If I wanted a long and healthy working life, I had to rethink.
-                           <br /><br />I needed something that was challenging, creative, and fun. Although I wanted to work with others
-                           and be part of a team, I also knew that I needed space to work undisturbed
-                           and focused to feel good. I needed to find a place where an alternative perspective is a strength,
-                           not a handicap. So I took an introductory Java course and it felt right."> Många kloka
-                    människor har genom åren försökt få mig att förstå att programmering är för
-                    mig. Men inte förrän nyligen började jag lyssna.
-                    Då jobbade jag i skolbibliotek. Jag älskade mitt jobb, och
-                    planerade för en påbyggnadsutbildning som skulle göra mig till fullfjädrad
-                    skolbibliotekarie.
-                    Som tur är tvingades jag
-                    inse i tid att allt som är roligt inte är nyttigt. Mitt jobb var toppen för mig i lagom små
-                    doser, men min neuroatypiska,
-                    ljudkänsliga hjärna skulle inte orka dela arbetsplats med tonåringar i längden. Om jag ville
-                    hålla ett arbetsliv var jag tvungen att tänka om.
-
-                    <br /><br />Jag behövde något som var utmanande, kreativt och roligt. Jag ville ha möjligheten
-                      att
-                      få skapa med andra och vara en del i ett arbetslag,
-                      men visste samtidigt att jag behöver utrymme att få arbeta ostört och fokuserat för att må
-                      bra.
-                      Jag behövde hitta en plats där en alternativ ingångsvinkel
-                      är en styrka och inte ett handikapp. Så jag gick en introduktionskurs i Java och det kändes
-                      helt rätt.
+                  <p className="pre-wrap">
+                    {t("about.whyCode.moreContent", {returnObjects: true}).join('')}
                   </p>
                 </div>
               </div>
@@ -237,15 +127,9 @@ function App() {
 
             <div className="d-flex flex-column flex-md-row justify-content-between mb-5" id="education">
               <div className="flex-grow-1">
-                <h3 className="mb-0" data-sv="Min utbildning" data-en="My education">Min utbildning </h3>
-                <p data-sv="Jag läser Nackademins KY-utbildning <a href='https://nackademin.se/utbildningar/javautvecklare-distans/' target='_blank'>Javautvecklare (distans)</a>. Kurser som ingår är till exempel objektorienterad programmering, funktionell programmering, backend, databasteknik, it-säkerhet, designmönster, frontend, devops med mera, och förutom Java har vi jobbat med till exempel Kotlin och JS."
-                   data-en="I'am enrolled in Nackademin's vocational education <a href='https://nackademin.se/utbildningar/javautvecklare-distans/' target='_blank'>Java Developer</a>. Courses include object-oriented programming, functional programming, backend, database technology, IT security, design patterns, frontend, devops and more.">
-                  Jag läser Nackademins KY-utbildning <a
-                    href="https://nackademin.se/utbildningar/javautvecklare-distans/"
-                    target="_blank">Javautvecklare (distans)</a>. Kurser som ingår är till exempel
-                  objektorienterad programmering, funktionell
-                  programmering, backend, databasteknik, it-säkerhet, designmönster, frontend, devops med mera,
-                  och förutom Java har vi jobbat med till exempel Kotlin och JS.
+                <h3 className="mb-0">{t("about.education.head")}</h3>
+                <p className="pre-wrap">
+                  "PLACEHOLDER LINKS"
                 </p>
 
                 <ul className="list-inline dev-icons">
@@ -264,94 +148,14 @@ function App() {
 
             <div className="d-flex flex-column flex-md-row justify-content-between mb-5" id="why-pick-me">
               <div className="flex-grow-1">
-                <h3 className="mb-0" data-sv="Varför välja mig?" data-en="Why pick me?">Varför välja mig?</h3>
-                <div className="subheading mb-2" data-sv="Det lätta svaret" data-en="There's the easy answer&nbsp;...">Det
-                  lätta svaret
-                </div>
-                <p
-                    data-sv="Jag är ett bra val. Jag jobbar hårt och noggrant, jag tar ansvar för mitt eget lärande och jag är
-                        social, driftig och pålitlig.
-                        Jag månar om mitt eget och andras välbefinnande. Mitt tidigare arbetsliv har inneburit mycket
-                        självständigt arbete och egna projekt. Jag är
-                        van vid att identifiera och lösa problem på egen hand, men även vid att samordna och organisera
-                        arbete med kollegor, samt vid att vägleda och stötta andra i deras lärande. Jag har mycket god
-                        förmåga att kommunicera i tal och skrift.
-                        Jag är ny på kod. Men kod passar mig, så jag kommer att bli bra på det."
-
-                    data-en="I am a good choice. I work hard and thoroughly, I take responsibility for my own learning and I am
-                            reliable, social and driven.
-                            I care about my own well-being, as well as the well-being of others. My previous working life has involved a lot of
-                            independent work and project managing. I am
-                            used to identifying and solving problems on my own. But I am also used to coordinating and organizing
-                            work with colleagues, as well as guiding and supporting others in their learning. I have good communication skills,
-                            both in writing and verbally.
-                            I am new to programming. But it suits me and I enjoy it, so I will be good at it.">
-                  Jag är ett bra val. Jag jobbar hårt och noggrant, jag tar ansvar för mitt eget lärande och jag
-                  är
-                  social, driftig och pålitlig.
-                  Jag månar om mitt eget och andras välbefinnande. Mitt tidigare arbetsliv har inneburit mycket
-                  självständigt arbete och egna projekt. Jag är
-                  van vid att identifiera och lösa problem på egen hand, men även vid att samordna och organisera
-                  arbete med kollegor, samt vid att vägleda och stötta andra i deras lärande. Jag har mycket god
-                  förmåga att kommunicera i tal och skrift.
-                  Jag är ny på kod. Men kod passar mig, så jag kommer att bli bra på det.
+                <h3 className="mb-0">{t("about.whyMe.head")}</h3>
+                <div className="subheading mb-2">{t("about.whyMe.subHead")}</div>
+                <p className="pre-wrap">
+                  {t("about.whyMe.content", {returnObjects: true}).join('')}
                 </p>
-                <div className="subheading mb-2" data-sv="Det mycket svårare svaret"
-                     data-en=" ...&nbsp;and there's the not so easy answer">Det mycket svårare svaret
-                </div>
-                <p
-                    data-sv='Om ditt företag är som många andra företag jag läst om den senaste tiden, har ni någonstans
-                        skrivet att ni strävar efter mångfald, värnar om alternativa perspektiv eller ser era
-                        medarbetares olikheter som er främsta styrka. Om det är mer än tomma ord för dig, hoppas jag att
-                        du läser vidare. Jag har inte levt det liv som någon i min ålder förväntas ha levt. Men jag har
-                        erfarenhet av att behöva hitta alternativa sätt att ta sig fram.
-
-
-                        <br /><br />
-                        Jag har en kognitiv funktionsnedsättning. De flesta jag möter, bekanta som kollegor, vet inte om
-                        den och märker inte av den. Men den påverkar
-                        alla aspekter av min tillvaro. Jag vet att jag tar en risk när jag berättar det här.
-
-                        <br /><br />Jag vet att jag tar en risk när jag berättar det här. Jag tycker inte ens att jag borde
-                        behöva berätta, och om du ger mig ett lillfinger kan jag prata hur länge som helst om vad
-                        jag tycker om vårt samhälle, vår arbetsmarknad och dess syn på vad som är “sjukt” och “friskt”.
-                        Men nu är det som det är, och jag
-                        håller just nu på att lägga om hela mitt liv, med målet att hitta en plats i samhället för mig,
-                        så jag väljer att spela med öppna kort.'
-
-                    data-en="If your company is like many others I've read about recently, you've written somewhere
-                            that you strive for diversity, cherish alternative perspectives, or consider your employees' differences
-                            to be your main strength. If these are more than empty words for you, I hope you'll keep reading.
-
-                             <br /><br />
-                             I have a neuropsychiatric functional disorder. Most people I meet, acquaintances and colleagues,
-                             don't know about it, nor do they notice it. But it affects every aspect of my life.
-
-                             I know I'm
-                             taking a risk by telling you this. In a perfect world, I shouldn’t have to tell you, and I'd
-                             better not get myself started on our society and its views on &quot;healthy&quot; versus
-                             &quot;dysfunctional&quot;. But things are what they are, and I'm currently in the process of
-                             reorganizing my entire life, with the goal of finding my spot in this society, so I choose
-                             to play with open cards.">
-
-                  Om ditt företag är som många andra företag jag läst om den senaste tiden, har ni någonstans
-                  skrivet att ni strävar efter mångfald, värnar om alternativa perspektiv eller ser era
-                  medarbetares olikheter som er främsta styrka. Om det är mer än tomma ord för dig, hoppas jag att
-                  du läser vidare. Jag har inte levt det liv som någon i min ålder förväntas ha levt. Men jag har
-                  erfarenhet av att behöva hitta alternativa sätt att ta sig fram.
-
-                  <br /><br />
-                    Jag har en kognitiv funktionsnedsättning. De flesta jag möter, bekanta som kollegor, vet inte om
-                    den och märker inte av den. Men den påverkar
-                    alla aspekter av min tillvaro.
-
-                    <br /><br />Jag vet att jag tar en risk när jag berättar det här. Jag tycker inte ens att jag borde
-                      behöva berätta det här, och om du ger mig ett lillfinger kan jag prata hur länge som helst om
-                      vad
-                      jag tycker om vårt samhälle, vår arbetsmarknad och dess syn på vad som är “sjukt” och “friskt”.
-                      Men nu är det som det är, och jag
-                      håller just nu på att lägga om hela mitt liv, med målet att hitta en plats i samhället för mig,
-                      så jag väljer att spela med öppna kort.
+                <div className="subheading mb-2">{t("about.hardAnswer.subHead")}</div>
+                <p className="pre-wrap">
+                  {t("about.hardAnswer.content", {returnObjects: true}).join('')}
                 </p>
 
                 <button className="btn btn-outline-primary btn-sm mb-3" type="button"
@@ -360,84 +164,8 @@ function App() {
                   <i className="fas fa-chevron-down me-1"></i>Mer om det ...
                 </button>
                 <div className="collapse" id="readMoreNpf">
-                  <p
-                      data-sv='Min hjärna är inte "lagom". Den gör nästan alltid alldeles för mycket eller alldeles för
-                        lite. Jag fungerar bäst när jag får göra komplexa, uppslukande saker
-                        som inte ger utrymme för splittrad uppmärksamhet. Som att spela, koda, sjunga eller arra
-                        musik.
-                        Men allt som hör vardagen till, allt sånt som andra gör på autopilot, tycker jag är orimligt
-                        svårt, och sociala
-                        sammanhang kostar mig enorma mängder energi. Liksom många andra npf-tjejer
-                        <br /> • <a
-                            href="https://www.additudemag.com/adhd-in-girls-women/"
-                            target="_blank">lyckades jag kompensera för mina svårigheter</a> ända tills jag var
-                        i 20-årsåldern
-                        <br /> • blev jag sjukskriven och <a
-                            href="https://psychology.org.au/insights/why-are-so-many-neurodivergent-women-misdiagnosed"
-                            target="_blank"> diagnostiserad med alla möjliga
-                        affektiva åkommor</a> som ung vuxen
-                        <br /> • <a
-                            href="https://www.durham.ac.uk/research/current/thought-leadership/women-with-autism--adhd-arent-diagnosed-until-adulthood/"
-                            target="_blank"> fick jag inte min rätta diagnos </a> förrän efter många år av ständigt krig med tillvaron.
-
-                        <br /><br />Men till slut fick jag den, och nu vet jag följande: Det är dyrt för mig att fungera
-                        "normalt". Därför har jag inte 100&nbsp;% arbetskapacitet
-                        – i alla fall inte om man med "100&nbsp;%" menar 40 timmar i veckan. Mina 100&nbsp;% går åt fortare
-                        än så. Trots det går jag en utbildning på 100&nbsp;%, och det innebär att jag söker praktik på
-                        100&nbsp;%. Men jag söker inte ett arbetsliv på 100&nbsp;%. Jag söker ett arbetsliv att hålla i.'
-
-                      data-en="My brain does not understand the concept of &quot;a reasonable amount&quot;. It's
-                                always putting in too much or too little. I work best when I get to focus on complex,
-                                immersive things that leave no room for divided attention, such as gaming, coding, singing
-                                or making musical scores. But everyday tasks, things others do on autopilot,
-                                I find unreasonably difficult, and social situations cost me enormous amounts of energy.
-                                Like many other NPF women
-
-                                <br /> • <a href=&quot;https://www.additudemag.com/adhd-in-girls-women/&quot;
-                        target=&quot;_blank&quot;>I managed to compensate for my difficulties</a> until I was
-                        in my early 20's
-
-                            <br /> • I was signed off sick and <a
-                            href=&quot;https://psychology.org.au/insights/why-are-so-many-neurodivergent-women-misdiagnosed&quot;
-                            target=&quot;_blank&quot;> diagnosed with all sorts of affective disorders</a> as a young adult
-
-
-                            <br /> • I had spent many years at constant war with existence <a
-                            href=&quot;https://www.durham.ac.uk/research/current/thought-leadership/women-with-autism--adhd-arent-diagnosed-until-adulthood/&quot;
-                            target=&quot;_blank&quot;>when I finally got the right diagnosis</a>.
-
-                            <br /><br />But in the end I got it, and now I know this: It's expensive for me to function
-                        &quot;normally&quot;. That's why I don't have 100&nbsp;% work capacity
-                        – at least not if by &quot;100&nbsp;%&quot; you mean 40 hours a week. My 100&nbsp;% goes by faster
-                        than that. Despite that, I'm doing a 100&nbsp;% education, and that means I'm looking for an internship
-                        at 100&nbsp;%. But I'm not looking for a 100&nbsp;% working life. I'm looking for a working life that's sustainable for me."
-
-                  >
-                    Min hjärna är inte "lagom". Den gör nästan alltid alldeles för mycket eller alldeles för
-                    lite. Jag fungerar bäst när jag får göra komplexa, uppslukande saker
-                    som inte ger utrymme för splittrad uppmärksamhet. Som att spela, koda, sjunga eller arra
-                    musik.
-                    Men allt som hör vardagen till, allt sånt som andra gör på autopilot, tycker jag är orimligt
-                    svårt, och sociala
-                    sammanhang kostar mig enorma mängder energi. Liksom många andra npf-tjejer
-                    <br /> • <a
-                        href="https://www.additudemag.com/adhd-in-girls-women/"
-                        target="_blank">lyckades jag kompensera för mina svårigheter</a> ända tills jag var
-                      i 20-årsåldern
-                      <br /> • blev jag sjukskriven och <a
-                          href="https://psychology.org.au/insights/why-are-so-many-neurodivergent-women-misdiagnosed"
-                          target="_blank"> diagnostiserad med alla möjliga
-                        affektiva åkommor</a> som ung vuxen
-                        <br /> • <a
-                            href="https://www.durham.ac.uk/research/current/thought-leadership/women-with-autism--adhd-arent-diagnosed-until-adulthood/"
-                            target="_blank"> fick jag inte min rätta diagnos</a> förrän efter många år av ständigt
-                          krig med tillvaron.
-
-                          <br /><br />Men till slut fick jag den, och nu vet jag följande: Det är dyrt för mig att fungera
-                            "normalt". Därför har jag inte 100 % arbetskapacitet
-                            – i alla fall inte om man med "100 %" menar 40 timmar i veckan. Mina 100 % går åt fortare
-                            än så. Trots det går jag en utbildning på 100 %, och det innebär att jag söker praktik på
-                            100 %. Men jag söker inte ett arbetsliv på 100 %. Jag söker ett arbetsliv att hålla i.
+                  <p className="pre-wrap">
+                    "PLACEHOLDER HARD ANSWER LINKS"
                   </p>
                 </div>
                 <div className="subheading mb-4" data-sv="Nu ska jag berätta varför det som har varit jobbigt för mig kan bli en
@@ -553,7 +281,8 @@ function App() {
                                 ledig.
                                 Jag vet att om jag låter min hjärna vila när den behöver, kommer den att vara fokuserad,
                                 effektiv och noggrann när jag behöver den
-                                till jobbet." data-en="I like to focus on work when I'm working, and on other things when I'm not.">
+                                till jobbet."
+                         data-en="I like to focus on work when I'm working, and on other things when I'm not.">
                       Jag gillar att fokusera på att jobba när jag jobbar, och på att vara ledig när jag är
                       ledig.
                       Jag vet att om jag låter min hjärna vila när den behöver, kommer den att vara fokuserad,
@@ -614,7 +343,7 @@ function App() {
         </section>
         <hr className="m-0"/>
 
-        { /*} Projects */ }
+        { /*} Projects */}
         <section className="resume-section" id="projects">
           <div className="resume-section-content">
             <h2 className="mb-5" data-sv="Projekt" data-en="Projects">Projekt</h2>

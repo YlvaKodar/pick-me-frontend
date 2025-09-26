@@ -7,6 +7,16 @@ import en from './locales/en';
 i18n.use(initReactI18next).init({
     resources: {
         en: {translation: en},
-        sv: {translation: sv}
+        sv: {translation: sv},
+    },
+
+    lng : "en",
+    fallbackLng: "en",
+
+    interpolation: {
+        escapeValue: false
     }
+
 });
+
+export default i18n;
