@@ -1,0 +1,12 @@
+{
+  "buttons": {
+    "showMore": "Tell me moooooore!",
+    "showLess": "TLDR",
+    "floatingApp": "Try my app",
+    "langTog": "SV"
+  },
+
+  "error": {
+    "videoError": "Sorry, your web browser does not support this media."
+  }
+}

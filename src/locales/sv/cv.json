@@ -1,0 +1,15 @@
+{
+  "title": "CV",
+
+  "head": "Mitt CV",
+
+  "buttons": {
+    "downloadText": "Ladda ner mitt CV"
+  },
+
+  "noSee": "Kan du inte se CV:t? <1>Öppna det i en ny flik här</1>",
+
+  "links": {
+    "cv": "/pdf/cv.pdf"
+  }
+}

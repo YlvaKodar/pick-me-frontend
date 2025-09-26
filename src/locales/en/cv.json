@@ -1,0 +1,15 @@
+{
+  "title": "CV",
+
+  "head": "My CV (only in Swedish)",
+
+  "buttons": {
+    "downloadText": "Download my CV"
+  },
+
+  "noSee": "Can't see my CV? <1>Click here to open it in a new tag.</1>",
+
+  "links": {
+    "cv": "/pdf/cv.pdf"
+  }
+}

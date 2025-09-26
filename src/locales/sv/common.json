@@ -1,0 +1,12 @@
+{
+  "buttons": {
+    "showMore": "Berätta meeeer!",
+    "showLess": "TLDR",
+    "floatingApp": "Prova min app",
+    "langTog": "EN"
+  },
+
+  "error": {
+    "videoError": "Åh nej, din browser stöder inte videotaggen!"
+  }
+}
