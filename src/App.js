@@ -210,51 +210,17 @@ function App() {
         { /*} Projects */}
         <section className="resume-section" id="projects">
           <div className="resume-section-content">
-            <h2 className="mb-5" data-sv="Projekt" data-en="Projects">Projekt</h2>
+            <h2 className="mb-5">{t("projects.title")}</h2>
             <div className="d-flex flex-column flex-md-row justify-content-between mb-5">
               <div className="flex-grow-1">
-                <h3 className="mb-0">Look Who's Talking</h3>
-                <div className="subheading mb-3" data-sv="Vilka får höras på era möten?"
-                     data-en="Whose voices are heard at your meetings?">Vilka får höras på era möten?
-                </div>
+                <h3 className="mb-0">{t("projects.lookWhosTalking.head")}</h3>
+                <div className="subheading mb-3">{t("projects.lookWhosTalking.subHead")}</div>
                 <div className="mt-3">
-                  <p data-sv="Look Who's Talking är ett verktyg menat att synliggöra hur talartid fördelas i könsblandade
-                            mötesgrupper. Studier visar att den egna upplevelsen av hur rättvist talartiden fördelats,
-                            oftast stämmer dåligt med verkligheten, särskilt hos den privilegierade gruppen. Men ett
-                            synliggörande av oönskade mönster kan leda till förbättrad möteskultur.
 
-                            <br /><br />Appen är ett tidtagar-verktyg som kan användas under möten. Resultatet av
-                            sammanställs i diagram som kan sparas ner i pdf-format.
-                            Den nuvarande webbappen är en prototyp; slutmålet är en PWA-app med utökad funktionalitet
-                            för till exempel inloggning, datalagring och statistik-vy för strukturella förändringar över
-                            tid.
+                  <p className="pre-wrap">
+                    {t("projects.lookWhosTalking.content", {returnObjects: true}).join('')}
+                  </p>
 
-                            <br /><br />Appen är framtagen i samarbete med GenderBalance.se."
-                     data-en="Look Who's Talking is a tool intended to visualize how speaking time
-                            is distributed in gender-mixed meetings. Studies have shown that our perception of how fairly speaking time
-                            has been distributed, rarely tallies with reality – we usually reckon it’s been a fair share if men did about
-                            75&nbsp;% of the talking (i’m sorry, just google it). But seeing these unwanted speaking patterns, is a good first step towards a more inclusive meeting culture.
-
-                            <br /><br />This app is a timer tool that can be used to collect data during meetings. The results
-                            are compiled in diagrams, and can be saved in PDF format.
-                            The current web app is a prototype; the end goal is a PWA with extended functionality,
-                            such as login, data storage and diagrams showing structural changes over
-                            time.
-
-                            <br /><br />The app is developed in collaboration with GenderBalance.se.
-                            ">Look Who's Talking är ett verktyg menat att synliggöra hur talartid
-                    fördelas i könsblandade
-                    mötesgrupper. Studier visar att den egna upplevelsen av hur rättvist talartiden fördelats,
-                    oftast stämmer dåligt med verkligheten, särskilt hos den privilegierade gruppen. Men ett
-                    synliggörande av oönskade mönster kan leda till förbättrad möteskultur.
-
-                    <br /><br />Appen är ett tidtagar-verktyg som kan användas under möten. Resultatet av
-                      sammanställs i diagram som kan sparas ner i pdf-format.
-                      Den nuvarande webbappen är en prototyp; slutmålet är en PWA-app med utökad funktionalitet
-                      för till exempel inloggning, datalagring och statistik-vy för strukturella förändringar över
-                      tid.
-
-                      <br /><br />Appen är framtagen i samarbete med GenderBalance.se. </p>
                   <a href="https://ylvakodar.github.io/LookWhosTalking/" className="btn btn-primary me-2"
                      target="_blank" data-sv="Prova Look Who's Talking" data-en="Try Look Who's Talking">Prova
                     Look Who's Talking</a>
@@ -265,45 +231,17 @@ function App() {
             </div>
             <div className="d-flex flex-column flex-md-row justify-content-between mb-5">
               <div className="flex-grow-1">
-                <h3 className="mb-0">Pixel Kitten</h3>
-                <div className="subheading mb-3">2D Java puzzle game</div>
-                <p data-sv="Pixel Kitten är hobbyprojektet jag plockat upp av och till sedan jag började lära mig Java. Jag
-                        var på jakt efter ett
-                        lustfyllt sidoprojekt som kunde tjäna både som avslappning och repetition, när jag snubblade
-                        över RyiSnows youtube-tutorial
-                        <a href=&quot;https://www.youtube.com/playlist?list=PL_QPQmz5C6WUF-pOQDsbsKbaBZqXj4qSq&quot;
-                    target=&quot;_blank&quot;>How to Make a 2D Game in Java</a>
-                    . Till skillnad från Ryi
-                    siktar
-                    jag inte på ett RPG adventure game. Istället hoppas jag förr eller senare kunna presentera
-                    pusselspelet Pixel Kitten, där en ensam pixelhjälte
-                    tvingas riskera alla sina nio liv bland mördarråttor och ändlösa labyrinter. Du hittar en teaser
-                    nedan. Men Pixel Kitten är ett slumrande projekt, så håll inte andan&nbsp;..."
+                <h3 className="mb-0">{t("projects.pixelKitten.head")}</h3>
+                <div className="subheading mb-3">{t("projects.pixelKitten.subHead")}</div>
 
-                   data-en="Pixel Kitten is the hobby project I've picked up on and off since I started learning Java. I
-                    was looking for a
-                    fun side project that could serve as both relaxation and rehearsal, when I stumbled
-                    over RyiSnow's youtube tutorial
-                    <a href=&quot;https://www.youtube.com/playlist?list=PL_QPQmz5C6WUF-pOQDsbsKbaBZqXj4qSq&quot;
-                     target=&quot;_blank&quot;>How to Make a 2D Game in Java</a>
-                    . Unlike Ryi
-                    I'm not aiming for an RPG adventure game. Instead, I hope one day to present
-                    the puzzle game Pixel Kitten, where a lone pixel hero
-                    is forced to risk all nine lives among killer rats and endless mazes. You’ll find a teaser
-                    below. But Pixel Kitten is a dormant project, so don't hold your breath&nbsp;...
-                    ">
-                  Pixel Kitten är hobbyprojektet jag plockat upp av och till sedan jag började lära mig Java. Jag
-                  var på jakt efter ett
-                  lustfyllt sidoprojekt som kunde tjäna både som avslappning och repetition, när jag snubblade
-                  över RyiSnows youtube-tutorial
-                  <a href="https://www.youtube.com/playlist?list=PL_QPQmz5C6WUF-pOQDsbsKbaBZqXj4qSq"
-                     target="_blank">How to Make a 2D Game in Java</a>
-                  . Till skillnad från Ryi
-                  siktar
-                  jag inte på ett RPG adventure game. Istället hoppas jag förr eller senare kunna presentera
-                  pusselspelet Pixel Kitten, där en ensam pixelhjälte
-                  tvingas riskera alla sina nio liv bland mördarråttor och ändlösa labyrinter. Du hittar en teaser
-                  nedan. Men Pixel Kitten är ett slumrande projekt, så håll inte andan ...
+                <p className="pre-wrap">
+                  {t("projects.pixelKitten.content1", {returnObjects: true}).join('')}
+
+                  <Trans i18nKey="projects.pixelKitten.contentWithLink" components={{
+                    1: <a href={t("projects.pixelKitten.linkRyiSnow")} target="_blank" rel="noopener" />
+                  }}
+                />
+                  {t("projects.pixelKitten.content2", {returnObjects: true}).join('')}
                 </p>
 
                 <div className="mb-3">
@@ -311,8 +249,8 @@ function App() {
                     <video controls poster="/images/kitten-thumbnail.jpg"
                            style={{width: '100%', height: '100%', objectFit: 'cover'}}>
                       <source src="/videos/hero-kitten-demo.mp4" type="video/mp4"/>
-                        <source src="/videos/hero-kitten-demo.webm" type="video/webm"/>
-                          Video not supported by browser.
+                      <source src="/videos/hero-kitten-demo.webm" type="video/webm"/>
+                      Video not supported by browser.
                     </video>
                   </div>
                 </div>
@@ -322,73 +260,20 @@ function App() {
         </section>
         <hr className="m-0"/>
 
-        { /* More*/ }
+        { /* More*/}
         <section className="resume-section" id="more">
           <div className="resume-section-content">
-            <h2 className="mb-5" data-sv="Annat jag gör" data-en="Other things I like to do">Annat jag gör</h2>
+            <h2 className="mb-5">{t("more.title")}</h2>
             <div className="d-flex flex-column flex-md-row justify-content-between mb-5">
               <div className="flex-grow-1">
-                <h3 className="mb-0" data-sv="Ylva sjunger" data-en="Music">Ylva sjunger</h3>
-                <div className="subheading mb-3" data-sv="Folksång och körnoter"
-                     data-en="Folk songs and musical scores">Folksång och körnoter
-                </div>
+                <h3 className="mb-0">{t("more.music.head")}</h3>
+                <div className="subheading mb-3">{t("more.music.subHead")}</div>
                 <div className="mt-3">
-                  <p data-sv="Ett av mitt livs stora kärlekar är den vokala
-                            folkmusiken. Skälen är för många och för stora,
-                            så jag nöjer mig med att säga att det
-                            finns få saker så gripande som en överkrusad folklig koral, eller så suggestiva som en
-                            riktigt köttig medeltida ballad. Jag är periodvis
-                            verksam som musiker med egen firma, men mitt musicerande är framförallt rekreativt.
 
-                            <br /><br />Just nu är jag framför allt aktiv i folk-kvartetten Ambra, som arrangerar och
-                            framför europeisk folkmusik.
-                            Syftet är inte att återskapa, utan att tolka, tradera och vara en liten del av en levande
-                            tradition. Tack vare Ambra får jag utforska
-                            nya vokaltraditioner, och möta sånger, berättelser, språk och traditioner som jag annars
-                            aldrig skulle kommit i kontakt med.
-
-                            <br /><br />Vokal musiktradition är till stor del monofon. Men jag är en stämsångsfantast och
-                            jag vill kunna sjunga folkliga visor i polyfona arr,
-                            utan att förlora musikens säregna prägel. Det är skälet till att jag började skriva egna
-                            arr. Jag arrangerar (främst svensk) folkmusik för
-                            fyrstämmig damkör. Några av dem finns till försäljning, styckvis eller i Ambras nothäfte."
-                     data-en="One of the great loves of my life is vocal folk songs. The reasons are endless,
-                            so for now, let me just state the fact that
-                            there are few things as moving as an overly ornate chorale, or as hauntingly suggestive and ruthless as a
-                            sanguine medieval ballad.
-
-                            <br /><br />Right now I am mainly active in the vocal folk quartet Ambra. Ambra arranges and
-                            performs European folk music.
-                            The aim is not to recreate, but to interpret, transmit and, by doing so, participate in a living oral
-                            tradition. Thanks to Ambra I get to explore
-                            unfamiliar vocal traditions and encounter songs, stories, languages and traditions that I would otherwise
-                            never have come into contact with.
-
-                            <br /><br />Our vocal tradition is largely monophonic. But I want to be able to sing traditional songs in polyphonic
-                            arrangements. And so I started to write musical arrangements of (mainly Swedish) folk songs for
-                            four-part women's choir. Some of them are available for purchase, individually or in Ambra's sheet music booklet.
-                            ">
-
-                    Ett av mitt livs stora kärlekar är den vokala
-                    folkmusiken. Skälen är för många och för stora,
-                    så jag nöjer mig med att säga att det
-                    finns få saker så gripande som en överkrusad folklig koral, eller så suggestiva som en
-                    riktigt köttig medeltida ballad. Jag är periodvis
-                    verksam som musiker med egen firma, men mitt musicerande är framförallt rekreativt.
-
-                    <br /><br />Just nu är jag framför allt aktiv i folk-kvartetten Ambra, som arrangerar och
-                      framför europeisk folkmusik.
-                      Syftet är inte att återskapa, utan att tolka, tradera och vara en liten del av en levande
-                      tradition. Tack vare Ambra får jag utforska
-                      nya vokaltraditioner, och möta sånger, berättelser, språk och traditioner som jag annars
-                      aldrig skulle kommit i kontakt med.
-
-                      <br /><br />Vokal musiktradition är till stor del monofon. Men jag är en stämsångsfantast och
-                        jag vill kunna sjunga folkliga visor i polyfona arr,
-                        utan att förlora musikens säregna prägel. Det är skälet till att jag började skriva egna
-                        arr. Jag arrangerar (främst svensk) folkmusik för
-                        fyrstämmig damkör. Några av dem finns till försäljning, styckvis eller i Ambras nothäfte.
+                  <p className="pre-wrap">
+                    {t("more.music.content", {returnObjects: true}).join('')}
                   </p>
+
                   <a href="https://sundmusik.com/product/ambra-fyrstammiga-favoriter-nothafte/"
                      className="btn btn-primary me-2" target="_blank" data-sv="Ambras nothäfte"
                      data-en="Ambra's sheet music">Ambras nothäfte</a>
@@ -397,65 +282,49 @@ function App() {
             </div>
             <div className="d-flex flex-column flex-md-row justify-content-between mb-5">
               <div className="flex-grow-1">
-                <h3 className="mb-0" data-sv="Ylva skapar" data-en="Craft and creativity">Ylva skapar</h3>
-                <div className="subheading mb-3" data-sv="Hantverk och skapande" data-en="Yarn and fabrics">Hantverk och
-                  skapande
-                </div>
-                <p data-sv="Jag gillar textilt hantverk. Jag syr, stickar och nålbinder. Men det får vi prata mer om en annan
-                        gång." data-en="Coming soon ...">Jag gillar textilt hantverk. Jag syr, stickar och nålbinder.
-                  Men det får vi prata mer om en annan
-                  gång.
+                <h3 className="mb-0">{t("more.craft.head")}</h3>
+                <div className="subheading mb-3">{t("more.craft.subHead")}</div>
+
+                <p className="pre-wrap">
+                  {t("more.craft.content", {returnObjects: true}).join('')}
                 </p>
+
               </div>
             </div>
             <div className="d-flex flex-column flex-md-row justify-content-between mb-5">
               <div className="flex-grow-1">
-                <h3 className="mb-0" data-sv="Ylva leker" data-en="Nothing useful what so ever">Ylva leker</h3>
-                <div className="subheading mb-3" data-sv="Jag tar trams på stort allvar"
-                     data-en="Taking nonsense seriously">Jag tar trams på stort allvar
-                </div>
-                <p data-sv="" data-en="Complex games and overambitious nonsense. Stupid theme parties,
-                    unnecessarily complicated gingerbread houses,
-                    stop motion films that no one sees
-                    and the endless planning of the next, useless project. I have a lot to be grateful for,
-                    but most of all I'm grateful that I get to live my life with someone who loves playing as much as I do.
-                    ">
-                  Komplexa spel och överambitiösa lekar. Dumma temafester,
-                  onödigt komplicerade pepparkaksbyggen,
-                  stop motion-filmer som ingen orkar se till slut
-                  och ständigt tramsande för tramsandets skull. Man orkar inte alltid. Men när man orkar, då ska
-                  man. Jag har mycket att vara tacksam för,
-                  men mest tacksam är jag för att jag får leva mitt liv med någon som känner likadant.
+                <h3 className="mb-0">{t("more.nonsens.head")}</h3>
+                <div className="subheading mb-3">{t("more.nonsens.subHead")}</div>
+
+                <p className="pre-wrap">
+                  {t("more.nonsens.content", {returnObjects: true}).join('')}
                 </p>
+
                 <div className="row">
                   <div className="col-md-6 mb-4">
                     <div className="video-container">
-                      <h5 className="mb-2">Tjukondag Knut 2023</h5>
+                      <h5 className="mb-2">{t("more.mediatags.knut.head")}</h5>
                       <div className="ratio ratio-16x9 mb-2">
                         <iframe src="https://www.youtube.com/embed/aV6m5jg17-k"
                                 title="Tjukondag knut 2023"
                                 loading="lazy"
                                 allowfullscreen></iframe>
                       </div>
-                      <p className="text-muted small" data-sv="Vår första pepparkaks-stop motion. Varning för starka
-                                    scener." data-en="Our first gingerbread stop motion.">Vår första pepparkaks-stop motion. Varning för
-                        starka
-                        scener.</p>
+                      <p className="text-muted small">
+                        {t("more.mediatags.knut.caption")}</p>
                     </div>
                   </div>
                   <div className="col-md-6 mb-4">
                     <div className="video-container">
-                      <h5 className="mb-2">En sorgesam visa om sjukdom och nöd</h5>
+                      <h5 className="mb-2">{t("more.mediatags.broadsheet.head")}</h5>
                       <div className="ratio ratio-16x9">
                         <iframe src="https://www.youtube.com/embed/Mdab5uCHgjM"
                                 title="En sorgesam visa om sjukdom och nöd"
                                 loading="lazy"
                                 allowfullscreen></iframe>
                       </div>
-                      <p className="text-muted small" data-sv="En alldeles för lång, skillingtrycks-inspirerad
-                                    pandemi-visa." data-en="A broadsheet inspired pandemic song.">En alldeles för lång,
-                        skillingtrycks-inspirerad
-                        pandemi-visa.
+                      <p className="text-muted small">
+                        {t("more.mediatags.broadsheet.caption")}
                       </p>
 
                     </div>
@@ -465,30 +334,30 @@ function App() {
                 <div className="row">
                   <div className="col-md-6 mb-4">
                     <div className="image-container">
-                      <h5 className="mb-2">Carmina Gutlandia</h5>
+                      <h5 className="mb-2">{t("more.mediatags.carmina.head")}</h5>
                       <div className="ratio ratio-16x9 mb-2">
                         <img src="/images/carmina.jpg"
                              alt="Carmina Burana"
                              className="img-fluid rounded"
                              style={{width: '100%', height: '100%', objectFit: 'cover'}}/>
                       </div>
-                      <p className="text-muted small" data-sv="Cards against humanity's schmedeltida plastsyrra."
-                         data-en="Cards against humanity's poor, schmedieval relation.">Cards against humanity's schmedeltida plastsyrra.
+                      <p className="text-muted small">
+                        {t("more.mediatags.carmina.caption")}
                       </p>
                     </div>
                   </div>
                   <div className="col-md-6 mb-4">
                     <div className="video-container">
-                      <h5 className="mb-2">Paper Moon</h5>
+                      <h5 className="mb-2">{t("more.mediatags.moon.head")}</h5>
                       <div className="ratio ratio-16x9 mb-2">
                         <video controls style={{width: '100%', height: '100%', objectFit: 'cover'}}>
                           <source src="/videos/moon.mp4" type="video/mp4"/>
-                            <source src="/videos/moon.webm" type="video/webm"/>
-                              Video not supported by browser.
+                          <source src="/videos/moon.webm" type="video/webm"/>
+                          Video not supported by browser.
                         </video>
                       </div>
-                      <p className="text-muted small" data-sv="En tjurig pappersmåne." data-en="A grumpy paper moon.">
-                        En tjurig pappersmåne.
+                      <p className="text-muted small">
+                        {t("more.mediatags.moon.caption")}
                       </p>
                     </div>
                   </div>
@@ -499,15 +368,15 @@ function App() {
         </section>
         <hr className="m-0"/>
 
-        { /*} CV */ }
+        { /*} CV */}
         <section className="resume-section" id="experience">
           <div className="resume-section-content">
-            <h2 className="mb-5">CV</h2>
+            <h2 className="mb-5">{t("cv.title")}</h2>
 
-            { /*} PDF Viewer */ }
+            { /*} PDF Viewer */}
             <div className="mb-4">
               <div className="d-flex justify-content-between align-items-center mb-3">
-                <h3 className="mb-0" data-sv="Mitt CV" data-en="My CV (only in Swedish)">Mitt CV</h3>
+                <h3 className="mb-0">{t("cv.head")}</h3>
                 <a href="assets/documents/cv.pdf" download="Ylva_CV.pdf" className="btn btn-primary"
                    data-sv="<i className=&quot;fas fa-download me-2&quot;></i>Ladda ner mitt CV"
                    data-en="<i className=&quot;fas fa-download me-2&quot;></i>Download my CV">
@@ -540,7 +409,7 @@ function App() {
                     Can't see my CV? <a href=&quot;assets/documents/cv.pdf&quot; target=&quot;_blank&quot;>Click here to open it in a new tag.</a></small>">
                 <small>
                   <i className="fas fa-exclamation-triangle me-1"></i>
-                  Kan du inte se CV:t? <a href="assets/documents/cv.pdf" target="_blank">Öppna det i en ny flik
+                  Kan du inte se CV:t? <a href="/pdf/cv.pdf" target="_blank">Öppna det i en ny flik
                   här.</a>
                 </small>
               </p>

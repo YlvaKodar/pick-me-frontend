@@ -21,19 +21,18 @@
   "pixelKitten" :{
     "head": "Pixel Kitten",
     "subHead": "2D Java puzzle game",
-    "content": [
+    "content1": [
       "Pixel Kitten är hobbyprojektet jag plockat upp av och till sedan jag började lära mig Java. ",
-      "Jag var på jakt efter ett lustfyllt sidoprojekt som kunde tjäna både som avslappning och repetition, ",
-      "när jag snubblade över RyiSnows youtube-tutorial <1>How to Make a 2D Game in Java</1>. ",
+      "Jag var på jakt efter ett lustfyllt sidoprojekt som kunde tjäna både som avslappning och repetition, "
+    ],
+    "contentWithLink": "när jag snubblade över RyiSnows youtube-tutorial <1>How to Make a 2D Game in Java</1>. ",
+    "content2": [
       "Till skillnad från Ryi siktar jag inte på ett RPG adventure game. ",
       "Istället hoppas jag förr eller senare kunna presentera pusselspelet Pixel Kitten, ",
       "där en ensam pixelhjälte tvingas riskera alla sina nio liv bland mördarråttor och ändlösa labyrinter. ",
       "Du hittar en teaser nedan. Men Pixel Kitten är ett slumrande projekt, så håll inte andan ..."
-    ]
-  },
-
-  "links": {
-    "ryiSnow": "https://www.youtube.com/playlist?list=PL_QPQmz5C6WUF-pOQDsbsKbaBZqXj4qSq"
+    ],
+    "linkRyiSnow": "https://www.youtube.com/playlist?list=PL_QPQmz5C6WUF-pOQDsbsKbaBZqXj4qSq"
   },
 
   "buttons": {
