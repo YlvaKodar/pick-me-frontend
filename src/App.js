@@ -1,5 +1,5 @@
 import './App.css';
-import { useTranslation } from 'react-i18next';
+import {Trans, useTranslation} from 'react-i18next';
 import StrengthList  from "./components/StrengthList";
 
 function App() {
@@ -130,7 +130,11 @@ function App() {
               <div className="flex-grow-1">
                 <h3 className="mb-0">{t("about.education.head")}</h3>
                 <p className="pre-wrap">
-                  "PLACEHOLDER LINKS"
+                  <Trans i18nKey="about.education.contentWithLink" components={{
+                    1: <a href={t("about.education.link")} target="_blank" rel="noopener" />
+                  }}
+                  />
+                  {t("about.education.content", {returnObjects: true}).join('')}
                 </p>
 
                 <ul className="list-inline dev-icons">
@@ -160,14 +164,36 @@ function App() {
                 </p>
 
                 <button className="btn btn-outline-primary btn-sm mb-3" type="button"
-                        data-bs-toggle="collapse" data-bs-target="#readMoreNpf"
-                        aria-expanded="false" aria-controls="readMoreNPF">
+                         data-bs-toggle="collapse" data-bs-target="#readMoreNpf"
+                         aria-expanded="false" aria-controls="readMoreNPF">
                   <i className="fas fa-chevron-down me-1"></i>Mer om det ...
                 </button>
-                <div className="collapse" id="readMoreNpf">
+
+                  <div className="collapse" id="readMoreNpf">
+
                   <p className="pre-wrap">
-                    "PLACEHOLDER HARD ANSWER LINKS"
+                    {t("about.hardAnswer.moreButtonContent.content1", {returnObjects: true}).join('')}
                   </p>
+
+                  <p className="pre-wrap">
+                    <Trans i18nKey="about.hardAnswer.moreButtonContent.npfList.item1" components={{
+                      1: <a href={t("about.hardAnswer.moreButtonContent.links.neuroOne")} target="_blank" rel="noopener"/>
+                    }}
+                    />
+                    <Trans i18nKey="about.hardAnswer.moreButtonContent.npfList.item2" components={{
+                      1: <a href={t("about.hardAnswer.moreButtonContent.links.neuroTwo")} target="_blank" rel="noopener"/>
+                    }}
+                    />
+                    <Trans i18nKey="about.hardAnswer.moreButtonContent.npfList.item3" components={{
+                      1: <a href={t("about.hardAnswer.moreButtonContent.links.neuroThree")} target="_blank" rel="noopener"/>
+                    }}
+                    />
+                  </p>
+
+                  <p className="pre-wrap">
+                    {t("about.hardAnswer.moreButtonContent.content2", {returnObjects: true}).join('')}
+                  </p>
+
                 </div>
                 <div className="subheading mb-4">{t("about.strength.subHead")}</div>
 

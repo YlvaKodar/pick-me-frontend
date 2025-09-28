@@ -45,11 +45,12 @@
 
   "education": {
     "head": "Min utbildning",
+    "contentWithLink": "Jag läser <1>Nackademins</1> KY-utbildning Javautvecklare (distans). ",
     "content": [
-      "Jag läser <1>Nackademins</1> KY-utbildning Javautvecklare (distans). ",
       "Kurser som ingår är till exempel objektorienterad programmering, funktionell programmering, backend, databasteknik, ",
       "it-säkerhet, designmönster, frontend, devops med mera, och förutom Java har vi jobbat med till exempel Kotlin och JS."
-    ]
+    ],
+    "link": "https://nackademin.se/utbildningar/javautvecklare-distans/"
   },
 
   "whyMe": {
@@ -65,7 +66,7 @@
   },
 
   "hardAnswer": {
-    "subHead" : "Det mycket svårare svaret",
+    "subHead": "Det mycket svårare svaret",
     "content": [
       "Om ditt företag är som många andra företag jag läst om den senaste tiden, ",
       "har ni någonstans skrivet att ni strävar efter mångfald, värnar om alternativa perspektiv ",
@@ -81,29 +82,37 @@
       "Men nu är det som det är, och jag håller just nu på att lägga om hela mitt liv, med målet att hitta en plats i samhället för mig, ",
       "så jag väljer att spela med öppna kort."
     ],
-    "moreContent": [
-      "Min hjärna är inte \"lagom\". Den gör nästan alltid alldeles för mycket eller alldeles för lite. ",
-      "Jag fungerar bäst när jag får göra komplexa, uppslukande saker som inte ger utrymme för splittrad uppmärksamhet. ",
-      "Som att spela, koda, sjunga eller arra musik. Men allt som hör vardagen till, allt sånt som andra gör på autopilot, ",
-      "tycker jag är orimligt svårt, och sociala sammanhang kostar mig enorma mängder energi. Liksom många andra npf-tjejer\n",
-      "• <2>lyckades jag kompensera för mina svårigheter</2> ända tills jag var i 20-årsåldern\n",
-      "• blev jag sjukskriven och <3>diagnostiserad med alla möjliga affektiva åkommor</3> som ung vuxen\n",
-      "• <4>fick jag inte min rätta diagnos förrän efter många år</4> av ständigt krig med tillvaron.\n\n",
-      "Men till slut fick jag den, och nu vet jag följande: Det är dyrt för mig att fungera \"normalt\". ",
-      "Därför har jag inte 100 % arbetskapacitet – i alla fall inte om man med \"100 %\" menar 40 timmar i veckan. ",
-      "Mina 100 % går åt fortare än så. Trots det går jag en utbildning på 100 %, men jag söker inte ett arbetsliv på 100 %. ",
-      "Jag söker ett arbetsliv att hålla i."
-    ]
+
+    "moreButtonContent": {
+      "content1": [
+        "Min hjärna är inte \"lagom\". Den gör nästan alltid alldeles för mycket eller alldeles för lite. ",
+        "Jag fungerar bäst när jag får göra komplexa, uppslukande saker som inte ger utrymme för splittrad uppmärksamhet. ",
+        "Som att spela, koda, sjunga eller arra musik. Men allt som hör vardagen till, allt sånt som andra gör på autopilot, ",
+        "tycker jag är orimligt svårt, och sociala sammanhang kostar mig enorma mängder energi. Liksom många andra npf-tjejer \n"
+      ],
+
+      "npfList": {
+        "item1": "• <1>lyckades jag kompensera för mina svårigheter</1> ända tills jag var i 20-årsåldern\n",
+        "item2": "• blev jag sjukskriven och <1>diagnostiserad med alla möjliga affektiva åkommor</1> som ung vuxen\n",
+        "item3": "• <1>fick jag inte min rätta diagnos förrän efter många år</1> av ständigt krig med tillvaron.\n"
+      },
+
+      "content2": [
+        "Men till slut fick jag den, och nu vet jag följande: Det är dyrt för mig att fungera \"normalt\". ",
+        "Därför har jag inte 100 % arbetskapacitet – i alla fall inte om man med \"100 %\" menar 40 timmar i veckan. ",
+        "Mina 100 % går åt fortare än så. Trots det går jag en utbildning på 100 %, men jag söker inte ett arbetsliv på 100 %. ",
+        "Jag söker ett arbetsliv att hålla i."
+      ],
+
+      "links": {
+        "neuroOne": "https://www.additudemag.com/adhd-in-girls-women/",
+        "neuroTwo": "https://psychology.org.au/insights/why-are-so-many-neurodivergent-women-misdiagnosed",
+        "neuroThree": "https://www.durham.ac.uk/research/current/thought-leadership/women-with-autism--adhd-arent-diagnosed-until-adulthood/"
+      }
+    }
   },
 
   "strength": {
     "subHead": "Nu ska jag berätta varför det som har varit jobbigt för mig kan bli en fördel för dig:"
-  },
-
-  "links": {
-    "nackademin": "https://nackademin.se/utbildningar/javautvecklare-distans/",
-    "neuroOne": "https://www.additudemag.com/adhd-in-girls-women/",
-    "neuroTwo": "https://psychology.org.au/insights/why-are-so-many-neurodivergent-women-misdiagnosed",
-    "neuroThree": "https://www.durham.ac.uk/research/current/thought-leadership/women-with-autism--adhd-arent-diagnosed-until-adulthood/"
   }
 }
