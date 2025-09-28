@@ -10,7 +10,7 @@ i18n.use(initReactI18next).init({
         sv: {translation: sv},
     },
 
-    lng : "en",
+    lng : "sv",
     fallbackLng: "en",
 
     interpolation: {
@@ -18,5 +18,3 @@ i18n.use(initReactI18next).init({
     }
 
 });
-
-export default i18n;

@@ -1,6 +1,9 @@
 import './App.css';
+import "./i18n";
 import {Trans, useTranslation} from 'react-i18next';
+import LanguageToggle from "./components/LanguageToggle";
 import StrengthList  from "./components/StrengthList";
+
 
 function App() {
 
@@ -19,12 +22,7 @@ function App() {
                                                src="/images/profile.jpg" alt="me i guess"/></span>
         </a>
 
-
-        <div className="language-toggle-container d-block">
-          <button className="language-toggle" id="languageToggle" onClick="toggleLanguage()">
-            <span id="currentLang">SV</span>
-          </button>
-        </div>
+        <LanguageToggle/>
 
         <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive"
                 aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
