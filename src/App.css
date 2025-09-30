@@ -11291,3 +11291,7 @@ a[aria-expanded="true"] .fa-chevron-down {
 .pre-wrap {
   white-space: pre-wrap;
 }
+
+.nav-link.active {
+  color: var(--bs-navbar-active-color) !important;
+}

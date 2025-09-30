@@ -262,7 +262,7 @@ function App() {
                         <iframe src="https://www.youtube.com/embed/aV6m5jg17-k"
                                 title="Tjukondag knut 2023"
                                 loading="lazy"
-                                allowfullscreen></iframe>
+                                allowFullScreen></iframe>
                       </div>
                       <p className="text-muted small">
                         {t("more.mediatags.knut.caption")}</p>
@@ -275,7 +275,7 @@ function App() {
                         <iframe src="https://www.youtube.com/embed/Mdab5uCHgjM"
                                 title="En sorgesam visa om sjukdom och nöd"
                                 loading="lazy"
-                                allowfullscreen></iframe>
+                                allowFullScreen></iframe>
                       </div>
                       <p className="text-muted small">
                         {t("more.mediatags.broadsheet.caption")}
