@@ -1,15 +1,31 @@
 {
-  "navbar": {
-    "about": "Om mig",
-    "projects": "Mina projekt",
-    "more": "Annat jag gör",
-    "cv": "CV"
-  },
-
-  "subNavbar": [
-    {"id":"about",  "item":"Blir det vi?"},
-    {"id":"why-code",  "item":"Varför kod?"},
-    {"id":"education",  "item":"Min utbildning"},
-    {"id":"why-pick-me",  "item":"Varför välja mig?"}
+  "navbar": [
+    {"id":"hello",  "item":"Ylva kodar", "hasSubList": false},
+    {
+      "id": "about",
+      "item": "Om mig",
+      "hasSubList": true,
+      "subNavbar": [
+        {
+          "id": "about",
+          "item": "Blir det vi?"
+        },
+        {
+          "id": "why-code",
+          "item": "Varför kod?"
+        },
+        {
+          "id": "education",
+          "item": "Min utbildning"
+        },
+        {
+          "id": "why-pick-me",
+          "item": "Varför välja mig?"
+        }
+      ]
+    },
+    {"id":"projects",  "item": "Mina projekt", "hasSubList": false},
+    {"id":"more",  "item":"Annat jag gör", "hasSubList": false},
+    {"id":"experience",  "item": "CV", "hasSubList": false}
   ]
 }

@@ -1,8 +1,8 @@
 import "../i18n";
 import LanguageToggle from "./LanguageToggle";
-import SubNavbar from "./SubNavbar";
+import Navbar from "./Navbar";
 
-function Navbar(){
+function Navigation(){
 
     return (
     <nav className="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
@@ -20,30 +20,10 @@ function Navbar(){
             <span className="navbar-toggler-icon"></span>
         </button>}
 
-        <div className="collapse navbar-collapse" id="navbarResponsive">
-            <ul className="navbar-nav">
-                <li className="nav-item">
-                    <a className="nav-link js-scroll-trigger" href="#hello">Ylva kodar</a></li>
+        <Navbar/>
 
-                <li className="nav-item">
-                    <a className="nav-link" href="#about" data-bs-toggle="collapse" data-bs-target="#aboutSubmenu"
-                       aria-expanded="false">
-                        <span>Om mig</span>
-                        <i className="fas fa-chevron-down"></i>
-                    </a>
-
-                    <SubNavbar/>
-
-                </li>
-
-                <li className="nav-item"><a className="nav-link js-scroll-trigger" href="#projects">Mina projekt</a></li>
-                <li className="nav-item"><a className="nav-link js-scroll-trigger" href="#more">Annat jag gör</a></li>
-                <li className="nav-item"><a className="nav-link js-scroll-trigger" href="#experience">CV</a></li>
-            </ul>
-        </div>
     </nav>
-
     );
 }
 
-export default Navbar;
+export default Navigation;

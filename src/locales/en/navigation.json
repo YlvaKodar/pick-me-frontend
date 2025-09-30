@@ -1,15 +1,31 @@
 {
-  "navbar": {
-    "about": "About me",
-    "projects": "My projects",
-    "more": "Other things i do",
-    "cv": "CV"
-  },
-
-  "subNavbar": [
-    {"id":"about",  "item":"Are we a match?"},
-    {"id":"why-code",  "item":"Why coding?"},
-    {"id":"education",  "item":"Education"},
-    {"id":"why-pick-me",  "item":"Why should you pick me?"}
+  "navbar": [
+    {"id":"hello",  "item":"Ylva kodar", "hasSubList": false},
+    {
+      "id": "about",
+      "item": "About me",
+      "hasSubList": true,
+      "subNavbar": [
+        {
+          "id": "about",
+          "item": "Are we a match?"
+        },
+        {
+          "id": "why-code",
+          "item": "Why coding?"
+        },
+        {
+          "id": "education",
+          "item": "Education"
+        },
+        {
+          "id": "why-pick-me",
+          "item": "Why should you pick me?"
+        }
+      ]
+    },
+    {"id":"projects",  "item":"My projects", "hasSubList": false},
+    {"id":"more",  "item":"Other things i do", "hasSubList": false},
+    {"id":"experience",  "item": "CV", "hasSubList": false}
   ]
 }

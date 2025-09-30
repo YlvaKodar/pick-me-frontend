@@ -2,7 +2,7 @@ import './App.css';
 import "./i18n";
 import {Trans, useTranslation} from 'react-i18next';
 import StrengthList  from "./components/StrengthList";
-import Navbar from "./components/Navigation";
+import Navigation from "./components/Navigation";
 
 
 function App() {
@@ -14,7 +14,7 @@ function App() {
 
       <div id="page-top">
 
-      <Navbar/>
+      <Navigation/>
 
       {/* Page content*/ }
       <div className="container-fluid p-0">

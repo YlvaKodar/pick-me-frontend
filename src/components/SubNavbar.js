@@ -1,24 +1,27 @@
-import "../i18n";
-import {useTranslation} from 'react-i18next';
 
-function SubNavbar() {
-
-    const {t} = useTranslation();
-    const subNavList= t ("navigation.subNavbar", {returnObjects: true});
+const SubNavbar = ({navItem}) => {
 
     return (
-        <div className="collapse" id="aboutSubmenu">
-            <ul className="list-unstyled">
-                {subNavList.map((id, item) => (
-                    <li key={id}>
-                        <a className="nav-link sub-nav-link" href={`#${id}`}>
-                            {item}
-                        </a>
-                    </li>
-                ))}
-            </ul>
-        </div>
+        <li className="nav-item">
+            <a className="nav-link" href={`#${navItem.id}`} data-bs-toggle="collapse" data-bs-target="#aboutSubmenu"
+               aria-expanded="false">
+                {navItem.item}
+            </a>
+            <i className="fas fa-chevron-down"></i>
+
+            <div className="collapse" id="aboutSubmenu">
+                <ul className="list-unstyled">
+                    {navItem.subNavbar.map((subItem) => (
+                        <li key={subItem.id}>
+                            <a className="nav-link sub-nav-link" href={`#${subItem.id}`}>
+                                {subItem.item}
+                            </a>
+                        </li>
+                    ))}
+                </ul>
+            </div>
+        </li>
     );
-}
+};
 
 export default SubNavbar;
