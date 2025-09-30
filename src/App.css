@@ -11111,8 +11111,13 @@ section.resume-section .resume-section-content {
   color: var(--bs-navbar-hover-color) !important;
 }
 
-a[aria-expanded="true"] .fa-chevron-down {
-  transform: rotate(180deg);
+a[aria-expanded="true"] .fa-chevron-right {
+  transform: rotate(90deg);
+  margin-left: 0.5rem;
+  transition: transform 0.3s ease;
+}
+
+.fa-chevron-right {
   transition: transform 0.3s ease;
 }
 
@@ -11292,6 +11297,7 @@ a[aria-expanded="true"] .fa-chevron-down {
   white-space: pre-wrap;
 }
 
-.nav-link.active {
+.nav-link.active,
+.sub-nav-link.active {
   color: var(--bs-navbar-active-color) !important;
 }
