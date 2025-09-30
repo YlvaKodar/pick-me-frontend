@@ -1,8 +1,8 @@
 import './App.css';
 import "./i18n";
 import {Trans, useTranslation} from 'react-i18next';
-import LanguageToggle from "./components/LanguageToggle";
 import StrengthList  from "./components/StrengthList";
+import Navbar from "./components/Navigation";
 
 
 function App() {
@@ -13,54 +13,10 @@ function App() {
     <div className="App">
 
       <div id="page-top">
-      {/* Navigation */}
-      <nav className="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
 
-        <a className="navbar-brand js-scroll-trigger" href="#page-top">
-          <span className="d-block d-lg-none">Ylva kodar</span>
-          <span className="d-none d-lg-block"><img className="img-fluid img-profile rounded-circle mx-auto mb-2"
-                                               src="/images/profile.jpg" alt="me i guess"/></span>
-        </a>
+      <Navbar/>
 
-        <LanguageToggle/>
-
-        <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive"
-                aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-          <span className="navbar-toggler-icon"></span>
-        </button>
-        <div className="collapse navbar-collapse" id="navbarResponsive">
-          <ul className="navbar-nav">
-            <li className="nav-item"><a className="nav-link js-scroll-trigger" href="#hello">Ylva kodar</a></li>
-            <li className="nav-item">
-              <a className="nav-link" href="#about" data-bs-toggle="collapse" data-bs-target="#aboutSubmenu"
-                 aria-expanded="false">
-                <span data-sv="Om mig" data-en="About me">Om mig</span>
-                <i className="fas fa-chevron-down"></i>
-              </a>
-              <div className="collapse" id="aboutSubmenu">
-                <ul className="list-unstyled">
-                  <li><a className="nav-link sub-nav-link" href="#about" data-sv="Blir det vi?"
-                         data-en="Will we hit it off?">Blir det vi?</a></li>
-                  <li><a className="nav-link sub-nav-link" href="#why-code" data-sv="Varför kod?" data-en="Why coding?">Varför
-                    kod?</a></li>
-                  <li><a className="nav-link sub-nav-link" href="#education" data-sv="Min utbildning"
-                         data-en="My coding education">Min utbildning</a></li>
-                  <li><a className="nav-link sub-nav-link" href="#why-pick-me" data-sv="Varför välja mig?"
-                         data-en="Why pick me?">Varför välja mig</a></li>
-                </ul>
-              </div>
-            </li>
-            <li className="nav-item"><a className="nav-link js-scroll-trigger" href="#projects" data-sv="Mina projekt"
-                                    data-en="My projects">Mina projekt</a></li>
-            <li className="nav-item"><a className="nav-link js-scroll-trigger" href="#more" data-sv="Annat jag gör"
-                                    data-en="Other things I like">Annat jag gör</a></li>
-            <li className="nav-item"><a className="nav-link js-scroll-trigger" href="#experience" data-sv="CV"
-                                    data-en="CV">CV</a></li>
-          </ul>
-        </div>
-      </nav>
-
-      {/*} Page content*/ }
+      {/* Page content*/ }
       <div className="container-fluid p-0">
 
         <section className="resume-section" id="hello">

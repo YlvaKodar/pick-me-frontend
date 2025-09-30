@@ -1,11 +1,15 @@
 {
-  "about": "Om mig",
-  "projects": "Mina projekt",
-  "more": "Annat jag gör",
-  "cv": "CV",
+  "navbar": {
+    "about": "Om mig",
+    "projects": "Mina projekt",
+    "more": "Annat jag gör",
+    "cv": "CV"
+  },
 
-  "areWeAMatch": "Blir det vi?",
-  "whyCode": "Varför kod?",
-  "education": "Min utbildning",
-  "whyMe": "Varför välja mig?"
+  "subNavbar": [
+    {"id":"about",  "item":"Blir det vi?"},
+    {"id":"why-code",  "item":"Varför kod?"},
+    {"id":"education",  "item":"Min utbildning"},
+    {"id":"why-pick-me",  "item":"Varför välja mig?"}
+  ]
 }

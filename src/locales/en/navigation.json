@@ -1,11 +1,15 @@
 {
-  "about": "About me",
-  "projects": "My projects",
-  "more": "Other things i do",
-  "cv": "CV",
+  "navbar": {
+    "about": "About me",
+    "projects": "My projects",
+    "more": "Other things i do",
+    "cv": "CV"
+  },
 
-  "areWeAMatch": "Are we a match?",
-  "whyCode": "Why coding?",
-  "education": "Education",
-  "whyMe": "Why should you pick me?"
+  "subNavbar": [
+    {"id":"about",  "item":"Are we a match?"},
+    {"id":"why-code",  "item":"Why coding?"},
+    {"id":"education",  "item":"Education"},
+    {"id":"why-pick-me",  "item":"Why should you pick me?"}
+  ]
 }
