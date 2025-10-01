@@ -1,15 +1,14 @@
 import './App.css';
-import "./i18n";
-import {Trans, useTranslation} from 'react-i18next';
 import Navigation from './components/navigation';
 import About from './components/about-section';
 import Hello from './components/hello-section';
 import Projects from './components/projects-section';
 import More from './components/more-section';
 import CV from './components/cv-section';
+import {FloatingButton} from './components/common';
 
 function App() {
-  const {t} = useTranslation();
+
   return (
     <div className="App">
 
@@ -37,19 +36,10 @@ function App() {
 
           <CV/>
 
-          <a href="https://ylvakodar.github.io/LookWhosTalking/"
-             target="_blank"
-             className="floating-app-btn"
-             title="Prova min webbapp Look Who's Talking">
-            <i className="fas fa-play me-2"></i>
-            <span className="floating-btn-text" data-sv="Prova min app" data-en="Try my web app">Prova min app</span>
-          </a>
+          <FloatingButton/>
+
         </div>
-
-
       </div>
-
-
     </div>
   );
 }
