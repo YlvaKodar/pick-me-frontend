@@ -1,15 +1,6 @@
 {
   "title": "Hello!",
 
-  "ylvakodar": {
-    "content": [
-      "Me: Creative and detail-oriented developer student with a passion for problem-solving and sustainability. ",
-      "You: Warm, knowledgeable and upright organization,",
-      "longing to offer a keen and curious junior a meaningful and (appropriately) challenging developer experience ",
-      "– remote or hybrid in Uppsala, Stockholm or Östersund."
-    ]
-  },
-
   "areWeAMatch": {
     "head": "Can I spend some time with you?",
     "content": [
@@ -31,16 +22,22 @@
       "programming is a creative process that requires precision, curiosity. ",
       "You need to understand rules and conventions, and you need to know when to follow them and when to try something unorthodox."
     ],
-    "moreContent": [
-      "Wise people have been trying to convince me to try programming for a long time. ",
-      "A few years ago, I finally heard them. I was working in a school library at the time. ",
-      "I loved my job, but I was forced to realize that it wouldn't work for me and my neuroatypical, noise-sensitive brain in the long run. ",
-      "If I wanted a long and healthy working life, I had to rethink.\n\n",
-      "I needed something that was challenging, creative, and fun. ",
-      "Although I wanted to work with others and be part of a team, I also knew that I needed space to work undisturbed and focused to feel good. ",
-      "I needed to find a place where an alternative perspective is a strength, ",
-      "not a handicap. So I took an introductory Java course and it felt right."
-    ]
+
+    "moreButtonContent": {
+
+      "id": "moreCode",
+
+      "content": [
+        "Wise people have been trying to convince me to try programming for a long time. ",
+        "A few years ago, I finally heard them. I was working in a school library at the time. ",
+        "I loved my job, but I was forced to realize that it wouldn't work for me and my neuroatypical, noise-sensitive brain in the long run. ",
+        "If I wanted a long and healthy working life, I had to rethink.\n\n",
+        "I needed something that was challenging, creative, and fun. ",
+        "Although I wanted to work with others and be part of a team, I also knew that I needed space to work undisturbed and focused to feel good. ",
+        "I needed to find a place where an alternative perspective is a strength, ",
+        "not a handicap. So I took an introductory Java course and it felt right."
+      ]
+    }
   },
 
   "education": {
@@ -81,6 +78,8 @@
     ],
 
     "moreButtonContent": {
+      "id": "moreNpf",
+
       "content1": [
         "My brain does not understand the concept of \"a reasonable amount\". It's always putting in too much or too little. ",
         "I work best when I get to focus on complex, immersive things that leave no room for divided attention, ",

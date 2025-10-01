@@ -1,16 +1,14 @@
 import './App.css';
 import "./i18n";
 import {Trans, useTranslation} from 'react-i18next';
-import StrengthList  from "./components/StrengthList";
-import Navigation from "./components/Navigation";
-import ShowMoreButton from "./components/ShowMoreButton";
+import Navigation from './components/navigation';
+import About from './components/about-section';
+import Hello from './components/hello-section';
+
 
 
 function App() {
-
   const {t} = useTranslation();
-  const testShowMore = t("about.whyCode", {returnObjects: true});
-
   return (
     <div className="App">
 
@@ -21,143 +19,12 @@ function App() {
       {/* Page content*/ }
       <div className="container-fluid p-0">
 
-        <section className="resume-section" id="hello">
-          <div className="resume-section-content">
-            <h1 className="mb-0">
-              YLVA
-              <span className="text-primary">KODAR</span>
-            </h1>
-            <div className="lead mb-5"></div>
-            <p className="lead mb-5 pre-wrap">
-              {t('about.ylvakodar.content', {returnObjects: true}).join('')}
-            </p>
-
-
-            <div className="social-icons">
-              <a className="social-icon" href="mailto:ylva.frojmark@yh.nackademin.se"><i
-                  className="fas fa-envelope"></i></a>
-              <a className="social-icon" href="https://github.com/YlvaKodar" target="_blank" rel="noopener"><i
-                  className="fab fa-github"></i></a>
-              <a className="social-icon" href="https://www.linkedin.com/in/ylva-fr%C3%B6jmark-439a70338/"
-                 target="_blank"
-                 rel="noopener"><i className="fab fa-linkedin-in"></i></a>
-            </div>
-          </div>
-        </section>
+        <Hello/>
 
         <hr className="m-0"/>
 
-        {/* About */}
-        <section className="resume-section" id="about">
-          <div className="resume-section-content">
-            <h2 className="mb-5">{t("about.title")}</h2>
-            <div className="d-flex flex-column flex-md-row justify-content-between mb-5" id="are-we-a-match">
-              <div className="flex-grow-1">
-                <div className="mt-3">
-                  <h3 className="mb-0">{t("about.areWeAMatch.head")}</h3>
-                  <p className="pre-wrap">
-                    {t("about.areWeAMatch.content", {returnObjects: true}).join('')}
-                  </p>
-                </div>
-              </div>
-            </div>
-            <div className="d-flex flex-column flex-md-row justify-content-between mb-5" id="why-code">
-              <div className="flex-grow-1">
-                <h3 className="mb-0">{t("about.whyCode.head")}</h3>
-                <p className="pre-wrap">
-                  {t("about.whyCode.content", {returnObjects: true}).join('')}
-                </p>
+        <About/>
 
-
-                <ShowMoreButton tldr = {testShowMore}/>
-
-                <div className="collapse" id="readMoreCode">
-                  <p className="pre-wrap">
-                    {t("about.whyCode.moreContent", {returnObjects: true}).join('')}
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            <div className="d-flex flex-column flex-md-row justify-content-between mb-5" id="education">
-              <div className="flex-grow-1">
-                <h3 className="mb-0">{t("about.education.head")}</h3>
-                <p className="pre-wrap">
-                  <Trans i18nKey="about.education.contentWithLink" components={{
-                    1: <a href={t("about.education.link")} target="_blank" rel="noopener" />
-                  }}
-                  />
-                  {t("about.education.content", {returnObjects: true}).join('')}
-                </p>
-
-                <ul className="list-inline dev-icons">
-                  <li className="list-inline-item"><i className="devicon-java-plain colored"></i></li>
-                  <li className="list-inline-item"><i className="devicon-kotlin-plain colored"></i></li>
-                  <li className="list-inline-item"><i className="devicon-javascript-plain colored"></i></li>
-                  <li className="list-inline-item"><i className="devicon-mysql-original colored"></i></li>
-                  <li className="list-inline-item"><i className="devicon-html5-plain colored"></i></li>
-                  <li className="list-inline-item"><i className="devicon-intellij-plain colored"></i></li>
-                  <li className="list-inline-item"><i className="devicon-spring-original colored"></i></li>
-                </ul>
-
-
-              </div>
-            </div>
-
-            <div className="d-flex flex-column flex-md-row justify-content-between mb-5" id="why-pick-me">
-              <div className="flex-grow-1">
-                <h3 className="mb-0">{t("about.whyMe.head")}</h3>
-                <div className="subheading mb-2">{t("about.whyMe.subHead")}</div>
-                <p className="pre-wrap">
-                  {t("about.whyMe.content", {returnObjects: true}).join('')}
-                </p>
-                <div className="subheading mb-2">{t("about.hardAnswer.subHead")}</div>
-                <p className="pre-wrap">
-                  {t("about.hardAnswer.content", {returnObjects: true}).join('')}
-                </p>
-
-                <button className="btn btn-outline-primary btn-sm mb-3" type="button"
-                         data-bs-toggle="collapse" data-bs-target="#readMoreNpf"
-                         aria-expanded="false" aria-controls="readMoreNPF">
-                  <i className="fas fa-chevron-down me-1"></i>Mer om det ...
-                </button>
-
-                  <div className="collapse" id="readMoreNpf">
-
-                  <p className="pre-wrap">
-                    {t("about.hardAnswer.moreButtonContent.content1", {returnObjects: true}).join('')}
-                  </p>
-
-                  <p className="pre-wrap">
-                    <Trans i18nKey="about.hardAnswer.moreButtonContent.npfList.item1" components={{
-                      1: <a href={t("about.hardAnswer.moreButtonContent.links.neuroOne")} target="_blank" rel="noopener"/>
-                    }}
-                    />
-                    <Trans i18nKey="about.hardAnswer.moreButtonContent.npfList.item2" components={{
-                      1: <a href={t("about.hardAnswer.moreButtonContent.links.neuroTwo")} target="_blank" rel="noopener"/>
-                    }}
-                    />
-                    <Trans i18nKey="about.hardAnswer.moreButtonContent.npfList.item3" components={{
-                      1: <a href={t("about.hardAnswer.moreButtonContent.links.neuroThree")} target="_blank" rel="noopener"/>
-                    }}
-                    />
-                  </p>
-
-                  <p className="pre-wrap">
-                    {t("about.hardAnswer.moreButtonContent.content2", {returnObjects: true}).join('')}
-                  </p>
-
-                </div>
-                <div className="subheading mb-4">{t("about.strength.subHead")}</div>
-
-                <StrengthList/>
-
-              </div>
-            </div>
-
-
-          </div>
-        </section>
         <hr className="m-0"/>
 
         { /*} Projects */}

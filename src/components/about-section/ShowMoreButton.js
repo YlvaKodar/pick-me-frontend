@@ -1,14 +1,12 @@
 import {useState} from "react";
-import "../i18n";
+import "../../i18n";
 import {useTranslation} from 'react-i18next';
 
-const ShowMoreButton = ({tldr}) =>{
+const ShowMoreButton = ({tldrId, tldrContent}) =>{
 
     const {t} = useTranslation();
     const [isOpen, setIsOpen] = useState(false);
-    const button = t ("common.buttons.showMore", {returnObjects: true});
-    const tldrId = `tldr-${tldr.head}`
-
+    const buttonText = t ("common.buttons.showMore", {returnObjects: true});
 
     return (
         <div>
@@ -21,14 +19,12 @@ const ShowMoreButton = ({tldr}) =>{
                     aria-controls={tldrId}
             >
                 <i className="fas fa-chevron-right"></i>
-                {isOpen ? button.less : button.more}
+                {isOpen ? buttonText.less : buttonText.more}
 
             </button>
 
             <div className={`collapse ${isOpen ? 'show' : ''}`} id={tldrId}>
-                <p className="pre-wrap">
-                    {Array.isArray(tldr.moreContent) ? tldr.moreContent.join('') : tldr.moreContent}
-                </p>
+                {tldrContent}
             </div>
 
         </div>

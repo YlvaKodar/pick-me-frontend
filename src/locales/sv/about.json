@@ -1,13 +1,6 @@
 {
   "title": "Hej!",
 
-  "ylvakodar": {
-    "content": [
-      "Finnes: Kreativ och detaljorienterad Javastudent med intresse för problemlösning och hållbarhet. Sökes: Stabil arbetsplats ",
-      "för en engagerad och nyfiken junior att växa i och lära av – distans eller hybrid i Uppsala, Stockholm eller Östersund."
-    ]
-  },
-
   "areWeAMatch": {
     "head": "Får jag va med dig?",
     "content": [
@@ -28,19 +21,25 @@
       "Man behöver förstå regler och konventioner, och man behöver veta när man bör följa dem och när det är läge att prova något nytt. ",
       "Och man behöver tycka att den euforiska känslan av att ha löst ett problem överväger den tålamodsprövande vägen dit. Om och om igen."
     ],
-    "moreContent": [
-      "Många kloka människor har genom åren försökt få mig att förstå att programmering är för mig. ",
-      "Men inte förrän nyligen började jag lyssna. Då jobbade jag i skolbibliotek. ",
-      "Jag älskade mitt jobb, och planerade för en påbyggnadsutbildning som skulle göra mig till fullfjädrad skolbibliotekarie. ",
-      "Som tur är tvingades jag inse i tid att allt som är roligt inte är nyttigt. Mitt jobb var toppen för mig i lagom små doser, ",
-      "men min neuroatypiska, ljudkänsliga hjärna skulle inte orka dela arbetsplats med tonåringar i längden. ",
-      "Om jag ville hålla ett arbetsliv var jag tvungen att tänka om.\n\n",
-      "Jag behövde något som var utmanande, kreativt och roligt. ",
-      "Jag ville ha möjligheten att få skapa med andra och vara en del i ett arbetslag, ",
-      "men visste samtidigt att jag behöver utrymme att få arbeta ostört och fokuserat för att må bra. ",
-      "Jag behövde hitta en plats där en alternativ ingångsvinkel är en styrka och inte ett handikapp. ",
-      "Så jag gick en introduktionskurs i Java och det kändes helt rätt."
-    ]
+
+    "moreButtonContent": {
+
+      "id": "moreCode",
+
+      "content":     [
+        "Många kloka människor har genom åren försökt få mig att förstå att programmering är för mig. ",
+        "Men inte förrän nyligen började jag lyssna. Då jobbade jag i skolbibliotek. ",
+        "Jag älskade mitt jobb, och planerade för en påbyggnadsutbildning som skulle göra mig till fullfjädrad skolbibliotekarie. ",
+        "Som tur är tvingades jag inse i tid att allt som är roligt inte är nyttigt. Mitt jobb var toppen för mig i lagom små doser, ",
+        "men min neuroatypiska, ljudkänsliga hjärna skulle inte orka dela arbetsplats med tonåringar i längden. ",
+        "Om jag ville hålla ett arbetsliv var jag tvungen att tänka om.\n\n",
+        "Jag behövde något som var utmanande, kreativt och roligt. ",
+        "Jag ville ha möjligheten att få skapa med andra och vara en del i ett arbetslag, ",
+        "men visste samtidigt att jag behöver utrymme att få arbeta ostört och fokuserat för att må bra. ",
+        "Jag behövde hitta en plats där en alternativ ingångsvinkel är en styrka och inte ett handikapp. ",
+        "Så jag gick en introduktionskurs i Java och det kändes helt rätt."
+      ]
+    }
   },
 
   "education": {
@@ -84,6 +83,8 @@
     ],
 
     "moreButtonContent": {
+      "id": "moreNpf",
+
       "content1": [
         "Min hjärna är inte \"lagom\". Den gör nästan alltid alldeles för mycket eller alldeles för lite. ",
         "Jag fungerar bäst när jag får göra komplexa, uppslukande saker som inte ger utrymme för splittrad uppmärksamhet. ",

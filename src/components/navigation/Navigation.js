@@ -1,5 +1,5 @@
-import "../i18n";
-import LanguageToggle from "./LanguageToggle";
+import "../../i18n";
+import LanguageToggle from "../LanguageToggle";
 import Navbar from "./Navbar";
 
 function Navigation(){
