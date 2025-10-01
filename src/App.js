@@ -4,6 +4,7 @@ import {Trans, useTranslation} from 'react-i18next';
 import Navigation from './components/navigation';
 import About from './components/about-section';
 import Hello from './components/hello-section';
+import Projects from './components/projects-section';
 
 
 
@@ -16,7 +17,6 @@ function App() {
 
       <Navigation/>
 
-      {/* Page content*/ }
       <div className="container-fluid p-0">
 
         <Hello/>
@@ -27,57 +27,8 @@ function App() {
 
         <hr className="m-0"/>
 
-        { /*} Projects */}
-        <section className="resume-section" id="projects">
-          <div className="resume-section-content">
-            <h2 className="mb-5">{t("projects.title")}</h2>
-            <div className="d-flex flex-column flex-md-row justify-content-between mb-5">
-              <div className="flex-grow-1">
-                <h3 className="mb-0">{t("projects.lookWhosTalking.head")}</h3>
-                <div className="subheading mb-3">{t("projects.lookWhosTalking.subHead")}</div>
-                <div className="mt-3">
+        <Projects/>
 
-                  <p className="pre-wrap">
-                    {t("projects.lookWhosTalking.content", {returnObjects: true}).join('')}
-                  </p>
-
-                  <a href="https://ylvakodar.github.io/LookWhosTalking/" className="btn btn-primary me-2"
-                     target="_blank" data-sv="Prova Look Who's Talking" data-en="Try Look Who's Talking">Prova
-                    Look Who's Talking</a>
-                  <a href="https://github.com/YlvaKodar/LookWhosTalking" className="btn btn-outline-primary"
-                     target="_blank" data-sv="GitHub-repo" data-en="GitHub repo">GitHub-repo</a>
-                </div>
-              </div>
-            </div>
-            <div className="d-flex flex-column flex-md-row justify-content-between mb-5">
-              <div className="flex-grow-1">
-                <h3 className="mb-0">{t("projects.pixelKitten.head")}</h3>
-                <div className="subheading mb-3">{t("projects.pixelKitten.subHead")}</div>
-
-                <p className="pre-wrap">
-                  {t("projects.pixelKitten.content1", {returnObjects: true}).join('')}
-
-                  <Trans i18nKey="projects.pixelKitten.contentWithLink" components={{
-                    1: <a href={t("projects.pixelKitten.linkRyiSnow")} target="_blank" rel="noopener" />
-                  }}
-                />
-                  {t("projects.pixelKitten.content2", {returnObjects: true}).join('')}
-                </p>
-
-                <div className="mb-3">
-                  <div className="ratio ratio-16x9">
-                    <video controls poster="/images/kitten-thumbnail.jpg"
-                           style={{width: '100%', height: '100%', objectFit: 'cover'}}>
-                      <source src="/videos/hero-kitten-demo.mp4" type="video/mp4"/>
-                      <source src="/videos/hero-kitten-demo.webm" type="video/webm"/>
-                      Video not supported by browser.
-                    </video>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
         <hr className="m-0"/>
 
         { /* More*/}
