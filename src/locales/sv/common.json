@@ -1,7 +1,11 @@
 {
   "buttons": {
-    "showMore": "Berätta meeeer!",
-    "showLess": "TLDR",
+
+    "showMore": {
+      "more": "Berätta meeeer!",
+      "less": "TLDR"
+    },
+
     "floatingApp": "Prova min app",
     "langTog": "EN"
   },

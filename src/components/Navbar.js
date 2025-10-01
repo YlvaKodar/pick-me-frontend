@@ -7,7 +7,7 @@ import {useState, useEffect} from "react";
 const Navbar = () =>{
 
     const {t} = useTranslation();
-    const navList= t ("navigation.navbar", {returnObjects: true});
+    const navList = t ("navigation.navbar", {returnObjects: true});
     const [activeSection, setActiveSection] = useState('hello');
 
     useEffect(() => {

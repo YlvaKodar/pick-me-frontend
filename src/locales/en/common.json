@@ -1,7 +1,11 @@
 {
   "buttons": {
-    "showMore": "Tell me moooooore!",
-    "showLess": "TLDR",
+
+    "showMore": {
+      "more": "Tell me moooooore!",
+      "less": "TLDR"
+    },
+
     "floatingApp": "Try my app",
     "langTog": "SV"
   },

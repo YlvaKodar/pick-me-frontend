@@ -11,12 +11,13 @@ const SubNavbar = ({navItem, activeSection}) => {
             <a className={`nav-link ${isActive ? 'active' : ''}`}
             href={`#${navItem.id}`}
 
-               onClick={(e) => {
+               onClick = {(e) => {
                    e.preventDefault();
                    setIsOpen(!isOpen)
                }}
 
                aria-expanded={isOpen}
+               aria-controls={submenuId}
 
                >
                 {navItem.item}

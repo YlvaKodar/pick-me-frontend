@@ -3,11 +3,13 @@ import "./i18n";
 import {Trans, useTranslation} from 'react-i18next';
 import StrengthList  from "./components/StrengthList";
 import Navigation from "./components/Navigation";
+import ShowMoreButton from "./components/ShowMoreButton";
 
 
 function App() {
 
   const {t} = useTranslation();
+  const testShowMore = t("about.whyCode", {returnObjects: true});
 
   return (
     <div className="App">
@@ -66,11 +68,8 @@ function App() {
                   {t("about.whyCode.content", {returnObjects: true}).join('')}
                 </p>
 
-                <button className="btn btn-outline-primary btn-sm mb-3" type="button"
-                        data-bs-toggle="collapse" data-bs-target="#readMoreCode"
-                        aria-expanded="false" aria-controls="readMoreCode">
-                  <i className="fas fa-chevron-down me-1"></i>Mer om varför jag började koda ...
-                </button>
+
+                <ShowMoreButton tldr = {testShowMore}/>
 
                 <div className="collapse" id="readMoreCode">
                   <p className="pre-wrap">

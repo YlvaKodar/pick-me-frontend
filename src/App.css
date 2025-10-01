@@ -11084,6 +11084,7 @@ section.resume-section .resume-section-content {
 /* ------------------------------------------------------------------------
    3.2 Sub-Navigation Links
    ------------------------------------------------------------------------ */
+
 .sub-nav-link {
   padding-left: 2rem !important;
   font-size: 0.9rem;
@@ -11111,19 +11112,20 @@ section.resume-section .resume-section-content {
   color: var(--bs-navbar-hover-color) !important;
 }
 
-a[aria-expanded="true"] .fa-chevron-right {
-  transform: rotate(90deg);
-  margin-left: 0.5rem;
-  transition: transform 0.3s ease;
+.nav-link.active,
+.sub-nav-link.active {
+  color: var(--bs-navbar-active-color) !important;
 }
 
-.fa-chevron-right {
+a[aria-expanded="true"] .fa-chevron-right {
+  transform: rotate(90deg);
   transition: transform 0.3s ease;
 }
 
 /* ------------------------------------------------------------------------
    3.3 Floating App Button
    ------------------------------------------------------------------------ */
+
 .floating-app-btn {
   position: fixed;
   bottom: 30px;
@@ -11290,14 +11292,24 @@ a[aria-expanded="true"] .fa-chevron-right {
 }
 
 /* ------------------------------------------------------------------------
-   3.5 Other
+   3.5 ShowMoreButton
    ------------------------------------------------------------------------ */
+
+button[aria-expanded="true"] .fa-chevron-right {
+  transform: rotate(90deg);
+  transition: transform 0.3s ease;
+}
+
+/* ------------------------------------------------------------------------
+   3.6 Other
+   ------------------------------------------------------------------------ */
+
+.fa-chevron-right {
+  margin-left: 0.3rem;
+  margin-right: 0.3rem;
+  transition: transform 0.3s ease;
+}
 
 .pre-wrap {
   white-space: pre-wrap;
-}
-
-.nav-link.active,
-.sub-nav-link.active {
-  color: var(--bs-navbar-active-color) !important;
 }
