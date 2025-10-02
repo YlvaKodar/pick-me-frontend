@@ -1,5 +1,6 @@
 import "../../i18n";
 import {Trans, useTranslation} from 'react-i18next';
+import {ASSETS, LINKS} from '../../constants';
 
 const Projects = () => {
     const {t} = useTranslation();
@@ -8,6 +9,9 @@ const Projects = () => {
     const pixelKitten = projects.pixelKitten;
     const buttons = projects.buttons;
     const error = t("common.error", {returnObjects: true});
+    const link = LINKS.projects
+    const image = ASSETS.images;
+    const video = ASSETS.videos;
 
     return (
         <section className="resume-section" id="projects">
@@ -23,9 +27,9 @@ const Projects = () => {
                                 {lookWhosTalking.content.join('')}
                             </p>
 
-                            <a href="https://ylvakodar.github.io/LookWhosTalking/" className="btn btn-primary me-2"
+                            <a href={link.lookWhosTalkingApp} className="btn btn-primary me-2"
                                target="_blank">{buttons.tryAppText}</a>
-                            <a href="https://github.com/YlvaKodar/LookWhosTalking" className="btn btn-outline-primary"
+                            <a href={link.lookWhosTalkingGithub} className="btn btn-outline-primary"
                                target="_blank">{buttons.gitHubRepoText}</a>
                         </div>
                     </div>
@@ -47,10 +51,10 @@ const Projects = () => {
 
                         <div className="mb-3">
                             <div className="ratio ratio-16x9">
-                                <video controls poster="/images/kitten-thumbnail.jpg"
+                                <video controls poster={image.thumbnailKitten}
                                        style={{width: '100%', height: '100%', objectFit: 'cover'}}>
-                                    <source src="/videos/hero-kitten-demo.mp4" type="video/mp4"/>
-                                    <source src="/videos/hero-kitten-demo.webm" type="video/webm"/>
+                                    <source src={video.mp4Kitten} type="video/mp4"/>
+                                    <source src={video.webmKitten} type="video/webm"/>
                                     {error.videoError}
                                 </video>
                             </div>

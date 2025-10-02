@@ -1,5 +1,6 @@
 import "../../i18n";
 import {Trans, useTranslation} from 'react-i18next';
+import {ICONS } from '../../constants';
 import ShowMoreButton from "./ShowMoreButton";
 import StrengthList from "./StrengthList";
 import ReadMoreWhyCode from "./ReadMoreWhyCode";
@@ -15,6 +16,7 @@ const About = () =>{
     const whyMe = about.whyMe;
     const hardAnswer = about.hardAnswer;
     const strength = about.strength;
+    const icon = ICONS.dev;
 
   return (
 
@@ -54,16 +56,13 @@ const About = () =>{
                           {education.content.join('')}
                       </p>
 
-                      <ul className="list-inline dev-icons">
-                          <li className="list-inline-item"><i className="devicon-java-plain colored"></i></li>
-                          <li className="list-inline-item"><i className="devicon-kotlin-plain colored"></i></li>
-                          <li className="list-inline-item"><i className="devicon-javascript-plain colored"></i></li>
-                          <li className="list-inline-item"><i className="devicon-mysql-original colored"></i></li>
-                          <li className="list-inline-item"><i className="devicon-html5-plain colored"></i></li>
-                          <li className="list-inline-item"><i className="devicon-intellij-plain colored"></i></li>
-                          <li className="list-inline-item"><i className="devicon-spring-original colored"></i></li>
+                      <ul className={icon.classUl}>
+                          {icon.icons.map(dev => (
+                              <li key={dev.name} className={icon.classLi}>
+                                  <i className={dev.className}></i>
+                              </li>
+                          ))}
                       </ul>
-
 
                   </div>
               </div>

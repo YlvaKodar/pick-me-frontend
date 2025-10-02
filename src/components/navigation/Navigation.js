@@ -1,8 +1,11 @@
 import "../../i18n";
+import {ASSETS} from '../../constants';
 import {LanguageToggle} from "../common";
 import Navbar from "./Navbar";
 
 function Navigation(){
+
+    const profile = ASSETS.images.profile;
 
     return (
     <nav className="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
@@ -10,7 +13,7 @@ function Navigation(){
         <a className="navbar-brand" href="#page-top">
             <span className="d-block d-lg-none">Ylva kodar</span>
             <span className="d-none d-lg-block"><img className="img-fluid img-profile rounded-circle mx-auto mb-2"
-                                                     src="/images/profile.jpg" alt="me i guess"/></span>
+                                                     src={profile.me} alt={profile.alt}/></span>
         </a>
 
         <LanguageToggle/>

@@ -1,5 +1,6 @@
 import "../../i18n";
 import {useTranslation} from 'react-i18next';
+import {ASSETS, LINKS} from '../../constants';
 
 const More = () =>{
 
@@ -11,6 +12,9 @@ const More = () =>{
     const mediatags = more.mediatags;
     const buttons = more.buttons;
     const error = t("common.error", {returnObjects: true});
+    const link = LINKS.more;
+    const image = ASSETS.images;
+    const video = ASSETS.videos;
 
 
     return (
@@ -27,7 +31,7 @@ const More = () =>{
                                 {music.content.join('')}
                             </p>
 
-                            <a href="https://sundmusik.com/product/ambra-fyrstammiga-favoriter-nothafte/"
+                            <a href={link.ambraSheetMusic}
                                className="btn btn-primary me-2" target="_blank">{buttons.ambraText}</a>
                         </div>
                     </div>
@@ -57,8 +61,8 @@ const More = () =>{
                                 <div className="video-container">
                                     <h5 className="mb-2">{mediatags.knut.head}</h5>
                                     <div className="ratio ratio-16x9 mb-2">
-                                        <iframe src="https://www.youtube.com/embed/aV6m5jg17-k"
-                                                title="Tjukondag knut 2023"
+                                        <iframe src={link.knut.link}
+                                                title={link.knut.title}
                                                 loading="lazy"
                                                 allowFullScreen></iframe>
                                     </div>
@@ -66,12 +70,13 @@ const More = () =>{
                                         {mediatags.knut.caption}</p>
                                 </div>
                             </div>
+
                             <div className="col-md-6 mb-4">
                                 <div className="video-container">
                                     <h5 className="mb-2">{mediatags.broadsheet.head}</h5>
                                     <div className="ratio ratio-16x9">
-                                        <iframe src="https://www.youtube.com/embed/Mdab5uCHgjM"
-                                                title="En sorgesam visa om sjukdom och nöd"
+                                        <iframe src={link.broadsheet.link}
+                                                title={link.broadsheet.link}
                                                 loading="lazy"
                                                 allowFullScreen></iframe>
                                     </div>
@@ -88,8 +93,8 @@ const More = () =>{
                                 <div className="image-container">
                                     <h5 className="mb-2">{mediatags.carmina.head}</h5>
                                     <div className="ratio ratio-16x9 mb-2">
-                                        <img src="/images/carmina.jpg"
-                                             alt="Carmina Burana"
+                                        <img src={image.carmina.image}
+                                             alt={image.carmina.alt}
                                              className="img-fluid rounded"
                                              style={{width: '100%', height: '100%', objectFit: 'cover'}}/>
                                     </div>
@@ -103,8 +108,8 @@ const More = () =>{
                                     <h5 className="mb-2">{mediatags.moon.head}</h5>
                                     <div className="ratio ratio-16x9 mb-2">
                                         <video controls style={{width: '100%', height: '100%', objectFit: 'cover'}}>
-                                            <source src="/videos/moon.mp4" type="video/mp4"/>
-                                            <source src="/videos/moon.webm" type="video/webm"/>
+                                            <source src={video.mp4Moon} type="video/mp4"/>
+                                            <source src={video.webmMoon} type="video/webm"/>
                                             {error.videoError}
                                         </video>
                                     </div>

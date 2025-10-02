@@ -1,10 +1,14 @@
 import "../../i18n";
 import {useTranslation} from 'react-i18next';
+import {LINKS, ICONS } from '../../constants';
 
 const Hello = () =>{
 
     const {t} = useTranslation();
     const hello = t("hello.ylvakodar", {returnObjects: true});
+    const icon = ICONS.social;
+    const link = LINKS.social;
+
 
     return (
         <section className="resume-section" id="hello">
@@ -18,14 +22,10 @@ const Hello = () =>{
                     {hello.content.join('')}
                 </p>
 
-                <div className="social-icons">
-                    <a className="social-icon" href="mailto:ylva.frojmark@yh.nackademin.se"><i
-                        className="fas fa-envelope"></i></a>
-                    <a className="social-icon" href="https://github.com/YlvaKodar" target="_blank" rel="noopener"><i
-                        className="fab fa-github"></i></a>
-                    <a className="social-icon" href="https://www.linkedin.com/in/ylva-fr%C3%B6jmark-439a70338/"
-                       target="_blank"
-                       rel="noopener"><i className="fab fa-linkedin-in"></i></a>
+                <div className={icon.classUl}>
+                    <a className={icon.classLi} href={link.email}><i className={icon.classEnvelope}></i></a>
+                    <a className={icon.classLi} href={link.github} target="_blank" rel="noopener"><i className={icon.classGithub}></i></a>
+                    <a className={icon.classLi} href={link.jlaLinkedink} target="_blank" rel="noopener"><i className={icon.classJlaLinkedink}></i></a>
                 </div>
             </div>
         </section>
