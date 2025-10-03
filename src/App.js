@@ -5,6 +5,7 @@ import Hello from './components/hello-section';
 import Projects from './components/projects-section';
 import More from './components/more-section';
 import CV from './components/cv-section';
+import Contact from './components/contact-section';
 import {FloatingButton} from './components/common';
 
 function App() {
@@ -35,6 +36,10 @@ function App() {
           <hr className="m-0"/>
 
           <CV/>
+
+          <hr className="m-0"/>
+
+          <Contact/>
 
           <FloatingButton/>
 

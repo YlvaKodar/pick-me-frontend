@@ -1,0 +1,16 @@
+{
+  "title": "Wanna get in touch?",
+
+  "head": "Contact me",
+
+  "nameLabel":  "Your name:",
+  "nameField": "Ada Lovelace",
+
+  "emailLabel": "Your email:",
+  "emailField": "hero@cypberspace.4ever",
+
+  "messageLabel": "Your message:",
+  "messageField": "Bugs and kisses",
+
+  "submit": "... and send!"
+}

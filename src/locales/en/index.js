@@ -6,6 +6,7 @@ import navigation from "./navigation.json";
 import projects from "./projects.json";
 import strengthList from "./strengthList.json";
 import common from "./common.json";
+import contact from "./contact.json";
 
 
 
@@ -17,7 +18,9 @@ const translation = {
     navigation,
     projects,
     strengthList,
-    common
+    common,
+    contact
 };
 
 export default translation;
+

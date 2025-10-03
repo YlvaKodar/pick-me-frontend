@@ -1,0 +1,16 @@
+{
+  "title": "Höras mer?",
+
+  "head": "Kontakta mig",
+
+  "nameLabel": "Ditt namn:",
+  "nameField": "Ada Lovelace",
+
+  "emailLabel": "Din email:",
+  "emailField": "hero@cypberspace.4ever",
+
+  "messageLabel": "Ditt meddelande:",
+  "messageField": "Bugs and kisses",
+
+  "submit": "... och skicka!"
+}
