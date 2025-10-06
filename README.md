@@ -10,5 +10,4 @@ coming later
 ## Tech stack
 – React
 – Bootstrap (https://startbootstrap.com/theme/resume)
-– deployment service; coming later
-– email service; coming later
+– deployment service; Netifly https://www.netlify.com/
