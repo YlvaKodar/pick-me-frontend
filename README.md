@@ -10,7 +10,7 @@ I chose React for this project for learning purposes, never having used it befor
 - Responsive design: Mobile-friendly Bootstrap theme.
 - Contact form: Integrated with backend for message handling and email notifications.
 
-## None Limitation and the very large room for improvments
+## None Limitation and the very large room for improvements
 # Not yet implemented
 - CI/CD Pipeline
 - Unit tests
@@ -19,7 +19,7 @@ I chose React for this project for learning purposes, never having used it befor
 
 ## Tech Stack
 - Frontend Framework: React
-- tyling: Bootstrap ([Start Bootstrap Resume Theme](https://startbootstrap.com/theme/resume))
+- Styling: Bootstrap ([Start Bootstrap Resume Theme](https://startbootstrap.com/theme/resume))
 - Internationalization: i18next
 - Deployment: Netlify (https://www.netlify.com/)
 
