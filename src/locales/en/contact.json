@@ -4,13 +4,17 @@
   "head": "Contact me",
 
   "nameLabel":  "Your name:",
-  "nameField": "Ada Lovelace",
+  "nameValidation": "(Please have, or make up, a name between 2 and 50 characters.)",
 
   "emailLabel": "Your email:",
-  "emailField": "hero@cypberspace.4ever",
+  "emailValidation": "(This does not seem to be a valid email. Get a new one.)",
 
   "messageLabel": "Your message:",
-  "messageField": "Bugs and kisses",
+  "messageValidation": "(At least 5 characters or dont even bother.)",
 
-  "submit": "... and send!"
+  "submit": "... and send!",
+  "sending": "On it ...",
+
+  "success": "Message sent! Thanks for thinking of me!",
+  "fail": "Well that didn't work ... try again?"
 }

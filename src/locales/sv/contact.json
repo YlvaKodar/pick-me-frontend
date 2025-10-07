@@ -4,13 +4,17 @@
   "head": "Kontakta mig",
 
   "nameLabel": "Ditt namn:",
-  "nameField": "Ada Lovelace",
+  "nameValidation": "(Skulle uppskatta om du heter något mellan 2 och 50 bokstäver långt.)",
 
   "emailLabel": "Din email:",
-  "emailField": "hero@cypberspace.4ever",
+  "emailValidation": "(Är det här verkligen din emailadress? Om så, försök med någon annans.)",
 
   "messageLabel": "Ditt meddelande:",
-  "messageField": "Bugs and kisses",
+  "messageValidation": "(Gärna minst fem bokstäver. Och kanske en haiku.)",
 
-  "submit": "... och skicka!"
+  "submit": "... och skicka!",
+  "sending": "...",
+
+  "success": "Skickat! Tack du!",
+  "fail": "Nåt gick fel ... prova igen?"
 }
