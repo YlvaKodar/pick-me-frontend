@@ -28,8 +28,9 @@ const Form = () =>{
 
         try {
             const API_URL = process.env.REACT_APP_API_URL || 'http://localhost:8080';
+            const ENDPOINT = process.env.MESSAGE_ENDPOINT;
 
-            const response = await fetch(`${API_URL}/api/message`, {
+            const response = await fetch(`${API_URL}${ENDPOINT}`, {
                 method: 'POST',
                 body: JSON.stringify(message),
                 headers: {'Content-Type': 'application/json'},
