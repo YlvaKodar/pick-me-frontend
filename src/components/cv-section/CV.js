@@ -35,7 +35,7 @@ const CV = () =>{
                         <div className="alert alert-info">
                             <i className="fas fa-info-circle me-2"></i>
                             <strong>{small.show}</strong>
-                            <a href={pdf.cv} target="_blank" className="alert-link">
+                            <a href={pdf.cv} target="_blank" rel="noreferrer" className="alert-link">
                                 {small.clickToSee}
                             </a>
                         </div>
@@ -48,7 +48,7 @@ const CV = () =>{
                             <i className="fas fa-exclamation-triangle me-1"></i>
 
                             <Trans i18nKey={cv.noSee} components={{
-                                1: <a href={link.cv} target="_blank" rel="noopener"/>
+                                1: <a href={link.cv} target="_blank" rel="noreferrer" aria-label="CV pfd link"/>
                             }}
                             />
 

@@ -50,7 +50,7 @@ const About = () =>{
                       <h3 className="mb-0">{education.head}</h3>
                       <p className="pre-wrap">
                           <Trans i18nKey={education.contentWithLink} components={{
-                              1: <a href={education.link} target="_blank" rel="noopener"/>
+                              1: <a href={education.link} target="_blank" rel="noreferrer" aria-label="Link to Nacckademin"/>
                           }}
                           />
                           {education.content.join('')}

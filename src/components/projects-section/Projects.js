@@ -28,9 +28,9 @@ const Projects = () => {
                             </p>
 
                             <a href={link.lookWhosTalkingApp} className="btn btn-primary me-2"
-                               target="_blank">{buttons.tryAppText}</a>
+                               target="_blank" rel="noreferrer">{buttons.tryAppText}</a>
                             <a href={link.lookWhosTalkingGithub} className="btn btn-outline-primary"
-                               target="_blank">{buttons.gitHubRepoText}</a>
+                               target="_blank" rel="noreferrer">{buttons.gitHubRepoText}</a>
                         </div>
                     </div>
                 </div>
@@ -43,7 +43,7 @@ const Projects = () => {
                             {pixelKitten.content1.join('')}
 
                             <Trans i18nKey={pixelKitten.contentWithLink} components={{
-                                1: <a href={pixelKitten.linkRyiSnow} target="_blank" rel="noopener"/>
+                                1: <a href={pixelKitten.linkRyiSnow} target="_blank" rel="noreferrer" aria-label="Link to Ryi Snow's youtube tutorial"/>
                             }}
                             />
                             {pixelKitten.content2.join('')}

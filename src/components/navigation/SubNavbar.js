@@ -4,7 +4,7 @@ const SubNavbar = ({navItem, activeSection}) => {
 
     const isActive = navItem.subNavbar?.some(sub => sub.id === activeSection);
     const [isOpen, setIsOpen] = useState(false);
-    const submenuId = "submenu-${navItem.id}";
+    const submenuId = `submenu-${navItem.id}`;
 
     return (
         <li className="nav-item">

@@ -14,17 +14,17 @@ const ReadMoreNpf = () => {
             <p className="pre-wrap">
                 <Trans i18nKey={hardAnswer.npfList.item1} components={{
                     1: <a href={hardAnswer.links.neuroOne} target="_blank"
-                          rel="noopener"/>
+                          rel="noreferrer" aria-label="NPF info link"/>
                 }}
                 />
                 <Trans i18nKey={hardAnswer.npfList.item2} components={{
                     1: <a href={hardAnswer.links.neuroTwo} target="_blank"
-                          rel="noopener"/>
+                          rel="noreferrer" aria-label="NPF info link"/>
                 }}
                 />
                 <Trans i18nKey={hardAnswer.npfList.item3} components={{
                     1: <a href={hardAnswer.links.neuroThree} target="_blank"
-                          rel="noopener"/>
+                          rel="noreferrer" aria-label="NPF info link"/>
                 }}
                 />
             </p>

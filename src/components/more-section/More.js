@@ -32,7 +32,7 @@ const More = () =>{
                             </p>
 
                             <a href={link.ambraSheetMusic}
-                               className="btn btn-primary me-2" target="_blank">{buttons.ambraText}</a>
+                               className="btn btn-primary me-2" target="_blank" rel="noreferrer">{buttons.ambraText}</a>
                         </div>
                     </div>
                 </div>

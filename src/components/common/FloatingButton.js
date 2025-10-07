@@ -7,7 +7,7 @@ const FloatingButton = () => {
 
     return (
         <a href="https://ylvakodar.github.io/LookWhosTalking/"
-           target="_blank"
+           target="_blank" rel="noreferrer"
            className="floating-app-btn"
            title="Prova min webbapp Look Who's Talking">
             <i className="fas fa-play me-2"></i>

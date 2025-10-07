@@ -24,8 +24,8 @@ const Hello = () =>{
 
                 <div className={icon.classUl}>
                     <a className={icon.classLi} href={link.email}><i className={icon.classEnvelope}></i></a>
-                    <a className={icon.classLi} href={link.github} target="_blank" rel="noopener"><i className={icon.classGithub}></i></a>
-                    <a className={icon.classLi} href={link.jlaLinkedink} target="_blank" rel="noopener"><i className={icon.classJlaLinkedink}></i></a>
+                    <a className={icon.classLi} href={link.github} target="_blank" rel="noreferrer"><i className={icon.classGithub}></i></a>
+                    <a className={icon.classLi} href={link.jlaLinkedink} target="_blank" rel="noreferrer"><i className={icon.classJlaLinkedink}></i></a>
                 </div>
             </div>
         </section>
