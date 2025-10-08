@@ -11,7 +11,7 @@ I chose React for this project for learning purposes, never having used it befor
 - Contact form: Integrated with backend for message handling and email notifications.
 
 ## None Limitation and the very large room for improvements
-# Not yet implemented
+### Not yet implemented
 - CI/CD Pipeline
 - Unit tests
 - Responsive design (some Bootstrap Resume template responsive features not fully converted to React patterns)
