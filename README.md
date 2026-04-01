@@ -24,9 +24,10 @@ I chose React for this project for learning purposes, never having used it befor
 - Deployment: Netlify (https://www.netlify.com/)
 
 ## Backend Project
-The backend is a Java Spring Boot Maven project, deployed on Railway. It uses a PostgreSQL database hosted on Render and the Brevo emailing service for saving messages and sending notifications when the contact form is used.
+The backend is a Java Spring Boot Maven project, previously deployed on Railway (but currently undeployed). It uses a PostgreSQL database hosted on Render and the Brevo emailing service for saving messages and sending notifications when the contact form is used.
 http://github.com/YlvaKodar/pick-me-backend
 http://pick-me-backend-production.up.railway.app
+
 
 ## Project Structure
 ```
