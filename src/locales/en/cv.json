@@ -12,9 +12,5 @@
     "clickToSee": "Click to open in new tag."
   },
 
-  "noSee": "Can't see my CV? <1>Click here to open it in a new tag.</1>",
-
-  "links": {
-    "cv": "/pdf/cv.pdf"
-  }
+  "noSee": "Can't see my CV? <0>Click here to open it in a new tag.</0>"
 }

@@ -24,14 +24,13 @@
       "Pixel Kitten is the hobby project I've picked up on and off since I started learning Java. ",
       "I was looking for a fun side project that could serve as both relaxation and rehearsal, "
     ],
-    "contentWithLink": "when I stumbled over RyiSnow's youtube tutorial <1>How to Make a 2D Game in Java</1>. ",
+    "contentWithLink": "when I stumbled over RyiSnow's youtube tutorial <0>How to Make a 2D Game in Java</0>. ",
     "content2": [
       "Unlike Ryi I'm not aiming for an RPG adventure game. ",
       "Instead, I hope one day to present the puzzle game Pixel Kitten, ",
       "where a lone pixel hero is forced to risk all nine lives among killer rats and endless mazes. ",
       "You’ll find a teaser below. But Pixel Kitten is a dormant project, so don't hold your breath ..."
-    ],
-    "linkRyiSnow": "https://www.youtube.com/playlist?list=PL_QPQmz5C6WUF-pOQDsbsKbaBZqXj4qSq"
+    ]
   },
 
   "buttons": {

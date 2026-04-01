@@ -5,6 +5,7 @@ import ShowMoreButton from "./ShowMoreButton";
 import StrengthList from "./StrengthList";
 import ReadMoreWhyCode from "./ReadMoreWhyCode";
 import ReadMoreNpf from "./ReadMoreNpf";
+import {LINKS} from "../../constants";
 
 
 const About = () =>{
@@ -49,9 +50,9 @@ const About = () =>{
                   <div className="flex-grow-1">
                       <h3 className="mb-0">{education.head}</h3>
                       <p className="pre-wrap">
-                          <Trans i18nKey={education.contentWithLink} components={{
-                              1: <a href={education.link} target="_blank" rel="noreferrer" aria-label="Link to Nacckademin"/>
-                          }}
+                          <Trans i18nKey={education.contentWithLink} components={[
+                              <a href={LINKS.about.nackademin} target="_blank" rel="noreferrer" aria-label="Link to Nacckademin"/>
+                          ]}
                           />
                           {education.content.join('')}
                       </p>

@@ -46,7 +46,7 @@ pick-me-frontend/
 │   ├── locales/             # i18next translation files (en, sv)
 │   ├── utils/               # Utility functions
 │   ├── App.css              # Main styles (from Bootstrap Resume template)
-│   ├── App.js               # Root component
+│   ├── App.jsx               # Root component
 │   ├── i18n.js              # i18next configuration
 │   ├── index.css            # Global styles
 │   └── index.js             # Application entry point

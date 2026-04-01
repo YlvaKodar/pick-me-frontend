@@ -26,7 +26,6 @@
     },
     {"id":"projects",  "item":"My projects", "hasSubList": false},
     {"id":"more",  "item":"Other things i do", "hasSubList": false},
-    {"id":"experience",  "item": "CV", "hasSubList": false},
-    {"id":"contact",  "item": "Contact me", "hasSubList": false}
+    {"id":"experience",  "item": "CV", "hasSubList": false}
   ]
 }

@@ -42,12 +42,11 @@
 
   "education": {
     "head": "Education",
-    "contentWithLink": "I am currently enrolled in <1>Nackademin</1>'s vocational education Java Developer. ",
+    "contentWithLink": "I am currently enrolled in <0>Nackademin</0>'s vocational education Java Developer. ",
     "content": [
       "Courses include object-oriented programming, functional programming, backend, database technology, IT security, ",
       "design patterns, frontend, devops and more."
-    ],
-    "link": "https://nackademin.se/utbildningar/javautvecklare-distans/"
+    ]
   },
 
   "whyMe": {
@@ -88,9 +87,9 @@
       ],
 
       "npfList": {
-        "item1": "• I managed to <1>compensate for my difficulties</1> until I was in my early 20's\n",
-        "item2": "• I was signed off sick and <1>diagnosed with all sorts of affective disorders</1> as a young adult\n",
-        "item3": "• I had spent many years at constant war with existence when <1>I finally got the right diagnosis</1>.\n"
+        "item1": "• I managed to <0>compensate for my difficulties</0> until I was in my early 20's\n",
+        "item2": "• I was signed off sick and <0>diagnosed with all sorts of affective disorders</0> as a young adult\n",
+        "item3": "• I had spent many years at constant war with existence when <0>I finally got the right diagnosis</0>.\n"
       },
 
       "content2": [
@@ -98,13 +97,7 @@
         "That's why I don't have 100 % work capacity – at least not if by \"100 %\" you mean 40 hours a week. ",
         "My 100 % goes by faster than that. Despite that, I'm doing a 100 % education. ",
         "But I'm not looking for a 100 % working life. I'm looking for a working life that's sustainable for me."
-      ],
-
-      "links": {
-        "neuroOne": "https://www.additudemag.com/adhd-in-girls-women/",
-        "neuroTwo": "https://psychology.org.au/insights/why-are-so-many-neurodivergent-women-misdiagnosed",
-        "neuroThree": "https://www.durham.ac.uk/research/current/thought-leadership/women-with-autism--adhd-arent-diagnosed-until-adulthood/"
-      }
+      ]
     }
   },
 

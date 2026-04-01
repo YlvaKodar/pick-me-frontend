@@ -12,9 +12,5 @@
     "clickToSee": "Klicka här för att öppna CV:t i en ny flik."
   },
 
-  "noSee": "Kan du inte se CV:t? <1>Öppna det i en ny flik här</1>",
-
-  "links": {
-    "cv": "/pdf/cv.pdf"
-  }
+  "noSee": "Kan du inte se CV:t? <0>Öppna det i en ny flik här</0>"
 }

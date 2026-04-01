@@ -26,7 +26,6 @@
     },
     {"id":"projects",  "item": "Mina projekt", "hasSubList": false},
     {"id":"more",  "item":"Annat jag gör", "hasSubList": false},
-    {"id":"experience",  "item": "CV", "hasSubList": false},
-    {"id":"contact",  "item": "Kontakta mig", "hasSubList": false}
+    {"id":"experience",  "item": "CV", "hasSubList": false}
   ]
 }

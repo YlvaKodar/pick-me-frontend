@@ -1,6 +1,6 @@
 import "../../i18n";
 import {Trans, useTranslation} from 'react-i18next';
-import {ASSETS} from '../../constants';
+import {ASSETS, LINKS} from '../../constants';
 
 const CV = () =>{
 
@@ -8,7 +8,7 @@ const CV = () =>{
     const cv = t("cv", {returnObjects: true});
     const buttons = cv.buttons;
     const small = cv.smallScreen;
-    const link = cv.links;
+    const link = LINKS.cv;
     const pdf = ASSETS.pdf
 
     return (
@@ -47,9 +47,9 @@ const CV = () =>{
                         <small>
                             <i className="fas fa-exclamation-triangle me-1"></i>
 
-                            <Trans i18nKey={cv.noSee} components={{
-                                1: <a href={link.cv} target="_blank" rel="noreferrer" aria-label="CV pfd link"/>
-                            }}
+                            <Trans i18nKey={cv.noSee} components={[
+                                <a href={link} target="_blank" rel="noreferrer" aria-label="CV pfd link"/>
+                            ]}
                             />
 
                         </small>

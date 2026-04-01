@@ -42,9 +42,9 @@ const Projects = () => {
                         <p className="pre-wrap">
                             {pixelKitten.content1.join('')}
 
-                            <Trans i18nKey={pixelKitten.contentWithLink} components={{
-                                1: <a href={pixelKitten.linkRyiSnow} target="_blank" rel="noreferrer" aria-label="Link to Ryi Snow's youtube tutorial"/>
-                            }}
+                            <Trans i18nKey={pixelKitten.contentWithLink} components={[
+                                 <a href={link.linkRyiSnow} target="_blank" rel="noreferrer" aria-label="Link to Ryi Snow's youtube tutorial"/>
+                            ]}
                             />
                             {pixelKitten.content2.join('')}
                         </p>

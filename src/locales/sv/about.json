@@ -44,12 +44,11 @@
 
   "education": {
     "head": "Min utbildning",
-    "contentWithLink": "Jag läser <1>Nackademins</1> KY-utbildning Javautvecklare (distans). ",
+    "contentWithLink": "Jag läser <0>Nackademins</0> KY-utbildning Javautvecklare (distans). ",
     "content": [
       "Kurser som ingår är till exempel objektorienterad programmering, funktionell programmering, backend, databasteknik, ",
       "it-säkerhet, designmönster, frontend, devops med mera, och förutom Java har vi jobbat med till exempel Kotlin och JS."
-    ],
-    "link": "https://nackademin.se/utbildningar/javautvecklare-distans/"
+    ]
   },
 
   "whyMe": {
@@ -93,9 +92,9 @@
       ],
 
       "npfList": {
-        "item1": "• <1>lyckades jag kompensera för mina svårigheter</1> ända tills jag var i 20-årsåldern\n",
-        "item2": "• blev jag sjukskriven och <1>diagnostiserad med alla möjliga affektiva åkommor</1> som ung vuxen\n",
-        "item3": "• <1>fick jag inte min rätta diagnos förrän efter många år</1> av ständigt krig med tillvaron.\n"
+        "item1": "• <0>lyckades jag kompensera för mina svårigheter</0> ända tills jag var i 20-årsåldern\n",
+        "item2": "• blev jag sjukskriven och <0>diagnostiserad med alla möjliga affektiva åkommor</0> som ung vuxen\n",
+        "item3": "• <0>fick jag inte min rätta diagnos förrän efter många år</0> av ständigt krig med tillvaron.\n"
       },
 
       "content2": [
@@ -103,13 +102,7 @@
         "Därför har jag inte 100 % arbetskapacitet – i alla fall inte om man med \"100 %\" menar 40 timmar i veckan. ",
         "Mina 100 % går åt fortare än så. Trots det går jag en utbildning på 100 %, men jag söker inte ett arbetsliv på 100 %. ",
         "Jag söker ett arbetsliv att hålla i."
-      ],
-
-      "links": {
-        "neuroOne": "https://www.additudemag.com/adhd-in-girls-women/",
-        "neuroTwo": "https://psychology.org.au/insights/why-are-so-many-neurodivergent-women-misdiagnosed",
-        "neuroThree": "https://www.durham.ac.uk/research/current/thought-leadership/women-with-autism--adhd-arent-diagnosed-until-adulthood/"
-      }
+      ]
     }
   },
 
