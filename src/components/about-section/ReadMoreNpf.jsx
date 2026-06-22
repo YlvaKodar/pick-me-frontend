@@ -30,9 +30,9 @@ const ReadMoreNpf = () => {
                 />
             </p>
 
-            <p className="pre-wrap">
-                {hardAnswer.content2.join('')}
-            </p>
+            {/*<p className="pre-wrap">*/}
+            {/*    {hardAnswer.content2.join('')}*/}
+            {/*</p>*/}
         </div>
     );
 }

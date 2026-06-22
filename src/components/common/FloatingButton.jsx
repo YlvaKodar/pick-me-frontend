@@ -6,7 +6,7 @@ const FloatingButton = () => {
     const buttonText = t("common.buttons.floatingApp", {returnObjects: true});
 
     return (
-        <a href="https://ylvakodar.github.io/LookWhosTalking/"
+        <a href="https://look-who-s-talking.vercel.app/"
            target="_blank" rel="noreferrer"
            className="floating-app-btn"
            title="Prova min webbapp Look Who's Talking">

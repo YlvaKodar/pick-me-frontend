@@ -9,10 +9,8 @@
       "Studies have shown that our perception of how fairly speaking time has been distributed, rarely tallies with reality ",
       "– we usually reckon it’s been a fair share if men did about 75 % of the talking (i’m sorry, just google it). ",
       "But seeing these unwanted speaking patterns, is a good first step towards a more inclusive meeting culture.\n\n",
-      "This app is a timer tool that can be used to collect data during meetings. The results are compiled in diagrams, ",
-      "and can be saved in PDF format. The current web app is a prototype; ",
-      "the end goal is a PWA with extended functionality, such as login, data storage and diagrams ",
-      "showing structural changes over time.\n\n",
+      "This progressive web app is a timer tool that can be used to collect data during meetings, and visualizing the result in pie sharts. ",
+      "The user can chose to create an account, in order do save meeting statistics in a data base and create meeting groups with other users.\n\n",
       "The app is developed in collaboration with GenderBalance.se."
     ]
   },

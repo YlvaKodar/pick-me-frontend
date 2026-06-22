@@ -9,11 +9,8 @@
       "Studier visar att den egna upplevelsen av hur rättvist talartiden fördelats, ",
       "oftast stämmer dåligt med verkligheten, särskilt hos den privilegierade gruppen. ",
       "Men ett synliggörande av oönskade mönster kan leda till förbättrad möteskultur.\n\n",
-      "Appen är ett tidtagar-verktyg som kan användas under möten. ",
-      "Resultatet sammanställs i diagram som kan sparas ner i pdf-format. ",
-      "Den nuvarande webbappen är en prototyp; ",
-      "slutmålet är en PWA-app med utökad funktionalitet för till exempel inloggning, ",
-      "datalagring och statistik-vy för strukturella förändringar över tid.\n\n",
+      "Med denna progressiva webbapp kan du smidigt registrera talartiden under pågående möten, och se resultatet i färgkodade paj-diagram. ",
+      "Du kan även välja att registrera ett användarkonto, skapa mötesgrupper med andra användare, och spara mötesstatistiken i en databas.\n\n",
       "Appen är framtagen i samarbete med GenderBalance.se."
     ]
   },
