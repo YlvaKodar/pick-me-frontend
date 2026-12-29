@@ -44,10 +44,11 @@
 
   "education": {
     "head": "Min utbildning",
-    "contentWithLink": "Jag läser <0>Nackademins</0> KY-utbildning Javautvecklare (distans). ",
+    "contentWithLink": "Jag har läst <0>Nackademins</0> KY-utbildning Javautvecklare (distans). ",
     "content": [
-      "Kurser som ingår är till exempel objektorienterad programmering, funktionell programmering, backend, databasteknik, ",
-      "it-säkerhet, designmönster, frontend, devops med mera, och förutom Java har vi jobbat med till exempel Kotlin och JS."
+      "Kurser som ingick var till exempel objektorienterad programmering, funktionell programmering, backend, databasteknik, ",
+      "it-säkerhet, designmönster, frontend, devops med mera, och förutom Java har vi jobbat med till exempel Kotlin och JS. ",
+      "Utöver det har jag läst en kurs i datakommunikation och nätverk på Högskolan Kristianstad."
     ]
   },
 

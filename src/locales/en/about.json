@@ -4,7 +4,7 @@
   "areWeAMatch": {
     "head": "Can I spend some time with you?",
     "content": [
-    "I'm an aspiring developer longing for my first Real Life Developer Experience. Can you give it to me?",
+    "I'm an aspiring developer longing for my first Real Life Developer Experience. Can you give it to me? ",
     "In exchange, I can offer you an enthusiastic and curious junior developer, with strong communication skills and high work ethics, ",
     "who comes highly recommended by former colleagues (in completely unrelated fields). ",
     "My main programming language is Java, but I'm open to trying new things.\n\n",
@@ -42,10 +42,11 @@
 
   "education": {
     "head": "Education",
-    "contentWithLink": "I am currently enrolled in <0>Nackademin</0>'s vocational education Java Developer. ",
+    "contentWithLink": "I graduated from <0>Nackademin</0>'s vocational education Java Developer in 2026. ",
     "content": [
-      "Courses include object-oriented programming, functional programming, backend, database technology, IT security, ",
-      "design patterns, frontend, devops and more."
+      "Courses included object-oriented programming, functional programming, backend, database technology, IT security, ",
+      "design patterns, frontend, devops and more. ",
+      "I also took a course in data communication and networks at Kristianstad university."
     ]
   },
 
