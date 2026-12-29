@@ -1,7 +1,7 @@
 # Pick Me Frontend
 
 ## Project description
-This portfolio web page is part of a DevOps course in my Java developer education. The assignment is to create and deploy a portfolio web page with frontend and backend in separate projects. This repository contains the frontend part.
+This portfolio web page is part of a DevOps course in my Java developer education. The assignment is to create and deploy a portfolio web page with frontend and backend in separate projects. This repository contains the frontend part. https://ylvakodar.netlify.app/ 
 
 I chose React for this project for learning purposes, never having used it before. The project is based on my existing portfolio page "Pick Me", originally hosted on GitHub Pages: https://github.com/YlvaKodar/PickMe
 
